@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+  <link rel="icon" type="image/png" href="../assets/images/favicon.png">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products by Category | Threadline Wholesale</title>
+  <meta name="description" content="Threadline products for men, women and kids. Explore each range, check fit and fabric, and request samples before you order.">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome (icons only) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- AOS 2.3.4 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+
+  <!-- Project styles -->
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/dark-mode.css">
+  <link rel="stylesheet" href="../assets/css/rtl.css">
+</head>
+<body>
+
+  <!-- Premium page loader: a brand mark draws in, then two curtain panels part to reveal the page -->
+  <div class="page-loader" id="pageLoader" aria-hidden="true">
+    <div class="pl-panel pl-top"></div>
+    <div class="pl-panel pl-bottom"></div>
+    <div class="pl-center">
+      <div class="pl-mark">
+        <svg class="pl-ring" viewBox="0 0 120 120" aria-hidden="true" focusable="false"><circle cx="60" cy="60" r="56"/></svg>
+        <span class="pl-icon"><i class="fa-solid fa-shirt"></i></span>
+      </div>
+      <p class="pl-word">Threadline</p>
+      <p class="pl-sub">Wholesale</p>
+    </div>
+    <div class="pl-foot">
+      <div class="pl-track"><span class="pl-bar" id="plBar"></span></div>
+      <p class="pl-count"><span id="cutPercent">0</span>%</p>
+    </div>
+  </div>
+
+  <!-- Reading progress bar -->
+  <div class="progress-bar" aria-hidden="true"></div>
+
+  <!-- Announcement bar -->
+  <div class="top-bar">
+    <span>FREE SHIPPING ON BULK ORDERS OVER $1,500</span>
+    <span class="top-bar-sep">|</span>
+    <span>MOQ FROM 12 PIECES PER STYLE</span>
+  </div>
+
+  <!-- Header (sticky) -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="index.html" class="logo" aria-label="Threadline Wholesale home">
+        <span class="logo-icon"><i class="fa-solid fa-shirt"></i></span>
+        <span class="logo-text">THREADLINE<small>WHOLESALE</small></span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+        <div class="nav-drop" data-drop>
+          <button class="nav-drop-btn " type="button" aria-expanded="false" aria-controls="homeMenu">Home <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></button>
+          <div class="nav-drop-menu" id="homeMenu">
+            <a href="index.html">Home 1</a>
+            <a href="home-2.html">Home 2</a>
+          </div>
+        </div>
+        <a href="about.html">Our Story</a>
+        <div class="nav-drop" data-drop>
+          <button class="nav-drop-btn active" type="button" aria-expanded="false" aria-controls="productsMenu">Products <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></button>
+          <div class="nav-drop-menu" id="productsMenu">
+            <a href="products.html#top">All Products</a>
+            <a href="products.html#men">Men</a>
+            <a href="products.html#women">Women</a>
+            <a href="products.html#kids">Kids</a>
+          </div>
+        </div>
+        <a href="minimum-catalog.html">Catalog</a>
+        <a href="minimum-order.html">Orders</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="header-toggle" id="themeToggle" type="button" aria-label="Toggle dark mode" title="Dark mode">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+        <button class="header-toggle dir-toggle" id="dirToggle" type="button" aria-label="Switch to right-to-left layout" title="Switch layout direction">
+          <span class="dir-label">RTL</span>
+        </button>
+        <a href="contact.html#enquiry-form" class="btn btn-dark header-cta">Request Quote</a>
+        <button class="icon-btn menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+<main id="prPage" class="pr-page">
+
+    <!-- 1. HERO: three category doors that open on hover -->
+    <section class="hero pr-hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow" data-aos="fade-up">Products</p>
+          <h1 class="hero-title" data-split>Shop the range <em>by who it's for.</em></h1>
+          <p class="hero-text" data-aos="fade-up" data-aos-delay="200">Three ranges, cut for three customers. Open a door to see the styles, their minimums and unit prices.</p>
+          <div class="hero-actions" data-aos="fade-up" data-aos-delay="300">
+            <a href="minimum-order.html" class="btn btn-dark">See Minimums</a>
+            <a href="minimum-catalog.html" class="btn btn-outline-dark">Full Catalog</a>
+          </div>
+        </div>
+        <div class="pr-doors" data-aos="fade-left" data-aos-delay="150">
+          <a class="pr-door" href="#men" data-door>
+            <img src="../assets/images/pexels-shvetsa-5325696.webp" alt="Group of young people in denim outfits">
+            <span class="pr-door-label"><small>01</small>Men</span>
+          </a>
+          <a class="pr-door" href="#women" data-door>
+            <img src="../assets/images/pexels-tima-miroshnichenko-7202801.webp" alt="Three women in pink and terracotta tailored suits">
+            <span class="pr-door-label"><small>02</small>Women</span>
+          </a>
+          <a class="pr-door" href="#kids" data-door>
+            <img src="../assets/images/pexels-shkrabaanthony-5893851.webp" alt="Group of children in denim and lilac shirts">
+            <span class="pr-door-label"><small>03</small>Kids</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2-4. PRODUCTS: sticky toolbar with range tabs, a filter sidebar, then three layouts -->
+    <div class="pr-range" id="prRange">
+      <div class="pr-toolbar">
+        <div class="pr-cat-tabs" role="tablist" aria-label="Filter by range">
+          <button type="button" class="pr-cat-tab is-on" role="tab" aria-selected="true" data-cat-tab="all">All</button>
+          <button type="button" class="pr-cat-tab" role="tab" aria-selected="false" data-cat-tab="men">Men</button>
+          <button type="button" class="pr-cat-tab" role="tab" aria-selected="false" data-cat-tab="women">Women</button>
+          <button type="button" class="pr-cat-tab" role="tab" aria-selected="false" data-cat-tab="kids">Kids</button>
+        </div>
+        <p class="pr-count" id="prCount" aria-live="polite"></p>
+        <button type="button" class="pf-toggle" id="pfToggle" aria-expanded="false" aria-controls="pfPanel"><i class="fa-solid fa-sliders" aria-hidden="true"></i> Filters</button>
+      </div>
+
+      <div class="pr-shell">
+        <aside class="pr-filters" id="pfPanel" aria-label="Product filters">
+          <div class="pf-head">
+            <h2>Refine</h2>
+            <button type="button" class="pf-reset" data-pf-reset>Reset</button>
+          </div>
+
+          <div class="pf-group">
+            <label class="pf-label" for="pfSearch">Search styles</label>
+            <div class="pf-search">
+              <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+              <input type="search" id="pfSearch" placeholder="e.g. denim, blazer" autocomplete="off">
+            </div>
+          </div>
+
+          <fieldset class="pf-group">
+            <legend class="pf-label">Minimum order</legend>
+            <label class="pf-option"><input type="radio" name="pfMoq" value="any" checked><span>Any</span></label>
+            <label class="pf-option"><input type="radio" name="pfMoq" value="6"><span>MOQ 6 pieces</span></label>
+            <label class="pf-option"><input type="radio" name="pfMoq" value="12"><span>MOQ 12 pieces</span></label>
+          </fieldset>
+
+          <div class="pf-group">
+            <div class="pf-price-row">
+              <label class="pf-label" for="pfPrice">Max unit price</label>
+              <output id="pfPriceOut" for="pfPrice">Any price</output>
+            </div>
+            <input type="range" id="pfPrice" min="4" max="28" step="0.1" value="28">
+          </div>
+        </aside>
+
+        <div class="pr-content">
+          <p class="pf-empty" id="pfEmpty" hidden>No styles match these filters. <button type="button" class="pf-link" data-pf-reset>Clear filters</button></p>
+
+      <section class="pr-cat pr-men" id="men" data-cat="men">
+        <header class="pr-cat-head" data-aos="fade-up">
+          <p class="eyebrow">01 · Men</p>
+          <h2 class="pr-title" data-split>Tailoring that <em>keeps its shape.</em></h2>
+          <p class="pr-sub">Tailoring, denim and outerwear built to hold their shape through a long season.</p>
+        </header>
+        <div class="pr-polaroids">
+          <figure class="pr-polaroid" data-name="Tailored Blazer" data-moq="6" data-price="18.90" style="--r:-4deg" data-aos="fade-up" data-aos-delay="0">
+            <div class="pr-polaroid-img"><img src="../assets/images/pexels-cottonbro-5319503.webp" alt="Outerwear and knitwear on a rail" loading="lazy"></div>
+            <figcaption><span class="pr-code">TL-104</span><strong>Tailored Blazer</strong><span class="pr-note">Structured two-button blazer, lined.</span><span class="pr-meta">MOQ 6 · <b>$18.90</b> / unit</span></figcaption>
+          </figure>
+          <figure class="pr-polaroid" data-name="Denim Work Shirt" data-moq="12" data-price="12.60" style="--r:3deg" data-aos="fade-up" data-aos-delay="120">
+            <div class="pr-polaroid-img"><img src="../assets/images/pexels-shvetsa-5325696.webp" alt="Group of young people in denim outfits" loading="lazy"></div>
+            <figcaption><span class="pr-code">TL-105</span><strong>Denim Work Shirt</strong><span class="pr-note">Mid-weight denim, double-stitched seams.</span><span class="pr-meta">MOQ 12 · <b>$12.60</b> / unit</span></figcaption>
+          </figure>
+          <figure class="pr-polaroid" data-name="Outerwear Shell" data-moq="6" data-price="21.40" style="--r:-2deg" data-aos="fade-up" data-aos-delay="240">
+            <div class="pr-polaroid-img"><img src="../assets/images/pexels-shkrabaanthony-7081122.webp" alt="Group wearing colourful knitwear" loading="lazy"></div>
+            <figcaption><span class="pr-code">TL-110</span><strong>Outerwear Shell</strong><span class="pr-note">Water-resistant shell with a packable hood.</span><span class="pr-meta">MOQ 6 · <b>$21.40</b> / unit</span></figcaption>
+          </figure>
+          <figure class="pr-polaroid" data-name="Classic White Dress Shirt" data-moq="12" data-price="11.90" style="--r:2deg" data-aos="fade-up" data-aos-delay="360">
+            <div class="pr-polaroid-img"><img src="../assets/images/pexels-peg1997-14072176.webp" alt="Man in a white dress shirt and navy trousers" loading="lazy"></div>
+            <figcaption><span class="pr-code">TL-112</span><strong>Classic White Dress Shirt</strong><span class="pr-note">Crisp poplin shirt with a tailored fit.</span><span class="pr-meta">MOQ 12 · <b>$11.90</b> / unit</span></figcaption>
+          </figure>
+          <figure class="pr-polaroid" data-name="Denim Fish-Patch Shirt" data-moq="12" data-price="16.90" style="--r:-3deg" data-aos="fade-up" data-aos-delay="480">
+            <div class="pr-polaroid-img"><img src="../assets/images/pexels-pietro-henricky-1289770821-35568703.webp" alt="Back view of a man in a denim shirt with a fish patch" loading="lazy"></div>
+            <figcaption><span class="pr-code">TL-113</span><strong>Denim Fish-Patch Shirt</strong><span class="pr-note">Short-sleeve denim with an applique back panel.</span><span class="pr-meta">MOQ 12 · <b>$16.90</b> / unit</span></figcaption>
+          </figure>
+          <figure class="pr-polaroid" data-name="Navy Double-Breasted Suit" data-moq="6" data-price="19.80" style="--r:-4deg" data-aos="fade-up" data-aos-delay="600">
+            <div class="pr-polaroid-img"><img src="../assets/images/alireza-heidarpour-IbDX9ytaNk4-unsplash.webp" alt="Man in a navy double-breasted suit against a dark wall" loading="lazy"></div>
+            <figcaption><span class="pr-code">TL-122</span><strong>Navy Double-Breasted Suit</strong><span class="pr-note">Double-breasted suit jacket with matching trousers.</span><span class="pr-meta">MOQ 6 · <b>$19.80</b> / unit</span></figcaption>
+          </figure>
+          <figure class="pr-polaroid" data-name="Grey Longline Overcoat" data-moq="6" data-price="22.60" style="--r:3deg" data-aos="fade-up" data-aos-delay="720">
+            <div class="pr-polaroid-img"><img src="../assets/images/mohamad-khosravi-frgKLqjmzE0-unsplash.webp" alt="Man in a grey longline overcoat and jeans" loading="lazy"></div>
+            <figcaption><span class="pr-code">TL-123</span><strong>Grey Longline Overcoat</strong><span class="pr-note">Wool-blend overcoat with a notch lapel.</span><span class="pr-meta">MOQ 6 · <b>$22.60</b> / unit</span></figcaption>
+          </figure>
+          <figure class="pr-polaroid" data-name="Open-Collar Shirt &amp; Tie" data-moq="12" data-price="12.40" style="--r:-2deg" data-aos="fade-up" data-aos-delay="840">
+            <div class="pr-polaroid-img"><img src="../assets/images/pexels-aram-rezaee-605447480-17275806.webp" alt="Man in a white shirt with a loosened black tie" loading="lazy"></div>
+            <figcaption><span class="pr-code">TL-124</span><strong>Open-Collar Shirt &amp; Tie</strong><span class="pr-note">Relaxed shirt in a fine textured cotton.</span><span class="pr-meta">MOQ 12 · <b>$12.40</b> / unit</span></figcaption>
+          </figure>
+          <figure class="pr-polaroid" data-name="Cream Knit Polo &amp; Chinos" data-moq="12" data-price="13.20" style="--r:2deg" data-aos="fade-up" data-aos-delay="960">
+            <div class="pr-polaroid-img"><img src="../assets/images/pexels-felix-kiss-568824727-28871760.webp" alt="Two men in a cream knit polo and chinos" loading="lazy"></div>
+            <figcaption><span class="pr-code">TL-125</span><strong>Cream Knit Polo &amp; Chinos</strong><span class="pr-note">Quarter-zip knit with tapered chinos.</span><span class="pr-meta">MOQ 12 · <b>$13.20</b> / unit</span></figcaption>
+          </figure>
+          <figure class="pr-polaroid" data-name="Ribbed Blue Knit Sweater" data-moq="12" data-price="12.80" style="--r:-3deg" data-aos="fade-up" data-aos-delay="1080">
+            <div class="pr-polaroid-img"><img src="../assets/images/pexels-maide-arslan-128712163-28452448.webp" alt="Man in a blue ribbed knit sweater and dark trousers" loading="lazy"></div>
+            <figcaption><span class="pr-code">TL-126</span><strong>Ribbed Blue Knit Sweater</strong><span class="pr-note">Fine-gauge ribbed knit with a crew neck.</span><span class="pr-meta">MOQ 12 · <b>$12.80</b> / unit</span></figcaption>
+          </figure>
+          <figure class="pr-polaroid" data-name="Tailored Chino Trousers" data-moq="12" data-price="11.60" style="--r:-4deg" data-aos="fade-up" data-aos-delay="1200">
+            <div class="pr-polaroid-img"><img src="../assets/images/pexels-mart-production-7256308.webp" alt="Two men in tailored chinos and boots on a city street" loading="lazy"></div>
+            <figcaption><span class="pr-code">TL-127</span><strong>Tailored Chino Trousers</strong><span class="pr-note">Slim-fit chinos in a soft twill.</span><span class="pr-meta">MOQ 12 · <b>$11.60</b> / unit</span></figcaption>
+          </figure>
+          <figure class="pr-polaroid" data-name="Dark Blazer &amp; Knit Turtleneck" data-moq="6" data-price="19.40" style="--r:3deg" data-aos="fade-up" data-aos-delay="1320">
+            <div class="pr-polaroid-img"><img src="../assets/images/pexels-mer0omex-11153470.webp" alt="Group of men in dark blazers and turtlenecks" loading="lazy"></div>
+            <figcaption><span class="pr-code">TL-128</span><strong>Dark Blazer &amp; Knit Turtleneck</strong><span class="pr-note">Lightweight blazer over a fine-knit turtleneck.</span><span class="pr-meta">MOQ 6 · <b>$19.40</b> / unit</span></figcaption>
+          </figure>
+          <figure class="pr-polaroid" data-name="Hooded Denim Jacket" data-moq="6" data-price="18.90" style="--r:-2deg" data-aos="fade-up" data-aos-delay="1440">
+            <div class="pr-polaroid-img"><img src="../assets/images/pexels-john-hope-1863738930-28638566.webp" alt="Man in a hooded denim jacket and wide-leg jeans" loading="lazy"></div>
+            <figcaption><span class="pr-code">TL-129</span><strong>Hooded Denim Jacket</strong><span class="pr-note">Washed denim with a detachable hood.</span><span class="pr-meta">MOQ 6 · <b>$18.90</b> / unit</span></figcaption>
+          </figure>
+          <figure class="pr-polaroid" data-name="Corduroy Overshirt" data-moq="12" data-price="14.50" style="--r:2deg" data-aos="fade-up" data-aos-delay="1560">
+            <div class="pr-polaroid-img"><img src="../assets/images/pexels-ivan-s-7671168.webp" alt="Two corduroy overshirts hanging on a rail" loading="lazy"></div>
+            <figcaption><span class="pr-code">TL-130</span><strong>Corduroy Overshirt</strong><span class="pr-note">Heavyweight cord overshirt with patch pockets.</span><span class="pr-meta">MOQ 12 · <b>$14.50</b> / unit</span></figcaption>
+          </figure>
+          <figure class="pr-polaroid" data-name="White Crew Sweatshirt" data-moq="12" data-price="10.20" style="--r:-3deg" data-aos="fade-up" data-aos-delay="1680">
+            <div class="pr-polaroid-img"><img src="../assets/images/mediamodifier-7cERndkOyDw-unsplash.webp" alt="White crew-neck sweatshirt laid flat with jeans and sneakers" loading="lazy"></div>
+            <figcaption><span class="pr-code">TL-131</span><strong>White Crew Sweatshirt</strong><span class="pr-note">Brushed fleece crew sweatshirt.</span><span class="pr-meta">MOQ 12 · <b>$10.20</b> / unit</span></figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="pr-cat pr-women" id="women" data-cat="women">
+        <header class="pr-cat-head" data-aos="fade-up">
+          <p class="eyebrow">02 · Women</p>
+          <h2 class="pr-title" data-split>Easy shapes, <em>repeat sellers.</em></h2>
+          <p class="pr-sub">Easy shapes and soft knits, cut for repeat orders and steady sell-through.</p>
+        </header>
+        <div class="pr-masonry">
+          <div class="pr-col" data-speed="0.08">
+          <article class="pr-tall" data-name="Oversized Shirt &amp; Jeans" data-moq="12" data-price="11.20" data-aos="fade-up" data-aos-delay="0">
+            <figure class="pr-tall-media"><img src="../assets/images/pexels-cottonbro-7760556.webp" alt="Two women in an oversized purple and pink shirt with jeans" loading="lazy"></figure>
+            <div class="pr-tall-body"><span class="pr-code">TL-103</span><h3>Oversized Shirt &amp; Jeans</h3><p>Relaxed poplin shirt worn with straight-leg jeans.</p><p class="pr-meta">MOQ 12 · <b>$11.20</b> / unit</p></div>
+          </article>
+          <article class="pr-tall" data-name="Oversized White Puffer Jacket" data-moq="6" data-price="24.80" data-aos="fade-up" data-aos-delay="200">
+            <figure class="pr-tall-media"><img src="../assets/images/reynier-carl-87m1_NfKld4-unsplash_1.webp" alt="Woman in an oversized white puffer jacket" loading="lazy"></figure>
+            <div class="pr-tall-body"><span class="pr-code">TL-114</span><h3>Oversized White Puffer Jacket</h3><p>Padded funnel-neck jacket with a relaxed fit.</p><p class="pr-meta">MOQ 6 · <b>$24.80</b> / unit</p></div>
+          </article>
+          <article class="pr-tall" data-name="Faux Fur Coat" data-moq="12" data-price="11.90" data-aos="fade-up" data-aos-delay="400">
+            <figure class="pr-tall-media"><img src="../assets/images/pexels-cottonbro-6069766.webp" alt="Three people in a faux fur coat, a red bomber and a leather jacket" loading="lazy"></figure>
+            <div class="pr-tall-body"><span class="pr-code">TL-135</span><h3>Faux Fur Coat</h3><p>Soft faux fur coat with a relaxed fit.</p><p class="pr-meta">MOQ 12 · <b>$11.90</b> / unit</p></div>
+          </article>
+          <article class="pr-tall" data-name="Embroidered Knit Sweater &amp; Jeans" data-moq="6" data-price="23.90" data-aos="fade-up" data-aos-delay="600">
+            <figure class="pr-tall-media"><img src="../assets/images/pexels-godisable-jacob-226636-947234.webp" alt="Woman in a pink knit sweater with rose embroidery and ripped jeans" loading="lazy"></figure>
+            <div class="pr-tall-body"><span class="pr-code">TL-137</span><h3>Embroidered Knit Sweater &amp; Jeans</h3><p>Fuzzy knit sweater with rose embroidery.</p><p class="pr-meta">MOQ 6 · <b>$23.90</b> / unit</p></div>
+          </article>
+          <article class="pr-tall" data-name="Striped Knit Vest &amp; Denim Skirt" data-moq="12" data-price="12.10" data-aos="fade-up" data-aos-delay="800">
+            <figure class="pr-tall-media"><img src="../assets/images/pexels-cottonbro-6069828.webp" alt="Woman in an orange and white striped knit vest and denim skirt" loading="lazy"></figure>
+            <div class="pr-tall-body"><span class="pr-code">TL-139</span><h3>Striped Knit Vest &amp; Denim Skirt</h3><p>Colour-block knit vest over a denim skirt.</p><p class="pr-meta">MOQ 12 · <b>$12.10</b> / unit</p></div>
+          </article>
+          </div>
+          <div class="pr-col pr-col-2" data-speed="-0.06">
+          <article class="pr-tall" data-name="Plaid Blazer &amp; White Jacket" data-moq="12" data-price="9.90" data-aos="fade-up" data-aos-delay="100">
+            <figure class="pr-tall-media"><img src="../assets/images/pexels-mikhail-nilov-9476327.webp" alt="Two women in a plaid blazer and a white blazer with a bouquet" loading="lazy"></figure>
+            <div class="pr-tall-body"><span class="pr-code">TL-109</span><h3>Plaid Blazer &amp; White Jacket</h3><p>Checked single-breasted blazer over a fitted tee.</p><p class="pr-meta">MOQ 12 · <b>$9.90</b> / unit</p></div>
+          </article>
+          <article class="pr-tall" data-name="Camel Trench Coat" data-moq="6" data-price="27.40" data-aos="fade-up" data-aos-delay="300">
+            <figure class="pr-tall-media"><img src="../assets/images/pexels-gustavo-fring-4173262.webp" alt="Woman in a beige trench coat holding shopping bags" loading="lazy"></figure>
+            <div class="pr-tall-body"><span class="pr-code">TL-134</span><h3>Camel Trench Coat</h3><p>Double-breasted trench with a belted waist.</p><p class="pr-meta">MOQ 6 · <b>$27.40</b> / unit</p></div>
+          </article>
+          <article class="pr-tall" data-name="Pink &amp; Grey Tailored Suit Set" data-moq="6" data-price="22.40" data-aos="fade-up" data-aos-delay="500">
+            <figure class="pr-tall-media"><img src="../assets/images/pexels-tima-miroshnichenko-7202771.webp" alt="Three women in pink and grey tailored suits" loading="lazy"></figure>
+            <div class="pr-tall-body"><span class="pr-code">TL-136</span><h3>Pink &amp; Grey Tailored Suit Set</h3><p>Matching blazer and trousers in soft pastel tones.</p><p class="pr-meta">MOQ 6 · <b>$22.40</b> / unit</p></div>
+          </article>
+          <article class="pr-tall" data-name="Denim Jacket Trio" data-moq="12" data-price="10.40" data-aos="fade-up" data-aos-delay="700">
+            <figure class="pr-tall-media"><img src="../assets/images/pexels-cottonbro-6770028.webp" alt="Three people in denim jackets against a grey wall" loading="lazy"></figure>
+            <div class="pr-tall-body"><span class="pr-code">TL-138</span><h3>Denim Jacket Trio</h3><p>Washed denim jackets worn over fitted tees.</p><p class="pr-meta">MOQ 12 · <b>$10.40</b> / unit</p></div>
+          </article>
+          <article class="pr-tall" data-name="Denim Jumpsuit" data-moq="12" data-price="10.80" data-aos="fade-up" data-aos-delay="900">
+            <figure class="pr-tall-media"><img src="../assets/images/pexels-mehmet-demi-r-746820582-20729711.webp" alt="Woman in a camel jacket over a denim jumpsuit" loading="lazy"></figure>
+            <div class="pr-tall-body"><span class="pr-code">TL-141</span><h3>Denim Jumpsuit</h3><p>Zip-front denim jumpsuit in a mid wash.</p><p class="pr-meta">MOQ 12 · <b>$10.80</b> / unit</p></div>
+          </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="pr-cat pr-kids" id="kids" data-cat="kids">
+        <header class="pr-cat-head" data-aos="fade-up">
+          <p class="eyebrow">03 · Kids</p>
+          <h2 class="pr-title" data-split>Made for <em>busy little days.</em></h2>
+          <p class="pr-sub">Everyday comfort from toddler to age twelve, with easy-care fabrics.</p>
+        </header>
+        <div class="pr-rounds">
+          <article class="pr-round" data-name="Safari Print Romper" data-moq="12" data-price="6.40" data-aos="zoom-in" data-aos-delay="0">
+            <div class="pr-round-media"><img src="../assets/images/pexels-ruxanda-scutelnic-1470184397-28259755.webp" alt="Safari print romper hanging on a wooden rail" loading="lazy"><span class="pr-badge">MOQ 12</span></div>
+            <div class="pr-round-body"><span class="pr-code">TL-115</span><h3>Safari Print Romper</h3><p>Short-sleeve romper with a button front.</p><p class="pr-price">$6.40<small> / unit</small></p></div>
+          </article>
+          <article class="pr-round" data-name="Denim &amp; Lilac Shirts" data-moq="12" data-price="6.90" data-aos="zoom-in" data-aos-delay="140">
+            <div class="pr-round-media"><img src="../assets/images/pexels-shkrabaanthony-5893851.webp" alt="Group of children in denim and lilac shirts" loading="lazy"><span class="pr-badge">MOQ 12</span></div>
+            <div class="pr-round-body"><span class="pr-code">TL-116</span><h3>Denim &amp; Lilac Shirts</h3><p>Soft cotton shirts in denim and lilac.</p><p class="pr-price">$6.90<small> / unit</small></p></div>
+          </article>
+          <article class="pr-round" data-name="Lilac Shirt Dress" data-moq="12" data-price="7.60" data-aos="zoom-in" data-aos-delay="280">
+            <div class="pr-round-media"><img src="../assets/images/pexels-shkrabaanthony-5893853.webp" alt="Girl in a lilac shirt dress with a purple knit sweater" loading="lazy"><span class="pr-badge">MOQ 12</span></div>
+            <div class="pr-round-body"><span class="pr-code">TL-117</span><h3>Lilac Shirt Midi Dress</h3><p>Button-front shirt dress with pockets.</p><p class="pr-price">$7.60<small> / unit</small></p></div>
+          </article>
+          <article class="pr-round" data-name="Navy Anchor Print Dress" data-moq="12" data-price="7.20" data-aos="zoom-in" data-aos-delay="420">
+            <div class="pr-round-media"><img src="../assets/images/pexels-vika-glitter-392079-1620759.webp" alt="Girl in a navy anchor print dress with a tulle hem" loading="lazy"><span class="pr-badge">MOQ 12</span></div>
+            <div class="pr-round-body"><span class="pr-code">TL-118</span><h3>Navy Anchor Print Dress</h3><p>Anchor print cotton with a tulle hem.</p><p class="pr-price">$7.20<small> / unit</small></p></div>
+          </article>
+          <article class="pr-round" data-name="Black Knit Top &amp; Cargo Pants" data-moq="12" data-price="8.40" data-aos="zoom-in" data-aos-delay="560">
+            <div class="pr-round-media"><img src="../assets/images/pexels-wolfart-30351852.webp" alt="Girl in a black knit top and wide cargo pants" loading="lazy"><span class="pr-badge">MOQ 12</span></div>
+            <div class="pr-round-body"><span class="pr-code">TL-119</span><h3>Black Knit Top &amp; Cargo Pants</h3><p>Ribbed knit top with wide-leg cargo pants.</p><p class="pr-price">$8.40<small> / unit</small></p></div>
+          </article>
+          <article class="pr-round" data-name="Colour-Block Tee &amp; Shorts" data-moq="12" data-price="5.20" data-aos="zoom-in" data-aos-delay="700">
+            <div class="pr-round-media"><img src="../assets/images/pexels-ricrodrigues-9554840.webp" alt="Boy in a grey and black colour-block tee and shorts" loading="lazy"><span class="pr-badge">MOQ 12</span></div>
+            <div class="pr-round-body"><span class="pr-code">TL-120</span><h3>Colour-Block Tee &amp; Shorts</h3><p>Two-tone cotton tee with matching black shorts.</p><p class="pr-price">$5.20<small> / unit</small></p></div>
+          </article>
+          <article class="pr-round" data-name="Knit &amp; Fleece Layers" data-moq="12" data-price="7.90" data-aos="zoom-in" data-aos-delay="840">
+            <div class="pr-round-media"><img src="../assets/images/pexels-ruxanda-scutelnic-1470184397-28259743.webp" alt="Knit polo, cardigan and fleece jacket on a rack" loading="lazy"><span class="pr-badge">MOQ 12</span></div>
+            <div class="pr-round-body"><span class="pr-code">TL-121</span><h3>Knit &amp; Fleece Layers</h3><p>Striped knit polo, cardigan and fleece-lined jacket.</p><p class="pr-price">$7.90<small> / unit</small></p></div>
+          </article>
+          <article class="pr-round" data-name="Yellow Floral Dress" data-moq="12" data-price="7.80" data-aos="zoom-in" data-aos-delay="980">
+            <div class="pr-round-media"><img src="../assets/images/pexels-ali-123-62577311-15359602.webp" alt="Girl in a yellow floral dress and white sunglasses" loading="lazy"><span class="pr-badge">MOQ 12</span></div>
+            <div class="pr-round-body"><span class="pr-code">TL-143</span><h3>Yellow Floral Dress</h3><p>Lace-trim floral dress with a sash.</p><p class="pr-price">$7.80<small> / unit</small></p></div>
+          </article>
+          <article class="pr-round" data-name="Sage Knit Sweater" data-moq="12" data-price="6.20" data-aos="zoom-in" data-aos-delay="1120">
+            <div class="pr-round-media"><img src="../assets/images/pexels-amina-filkins-5559993.webp" alt="Boy in a sage ribbed knit sweater" loading="lazy"><span class="pr-badge">MOQ 12</span></div>
+            <div class="pr-round-body"><span class="pr-code">TL-144</span><h3>Sage Knit Sweater</h3><p>Chunky ribbed knit with a funnel neck.</p><p class="pr-price">$6.20<small> / unit</small></p></div>
+          </article>
+          <article class="pr-round" data-name="Brooklyn Sweatshirt &amp; Jogger Set" data-moq="12" data-price="6.80" data-aos="zoom-in" data-aos-delay="1260">
+            <div class="pr-round-media"><img src="../assets/images/pexels-amina-filkins-5560019.webp" alt="Boy in a grey Brooklyn sweatshirt and sage joggers" loading="lazy"><span class="pr-badge">MOQ 12</span></div>
+            <div class="pr-round-body"><span class="pr-code">TL-145</span><h3>Brooklyn Jogger Set</h3><p>Fleece sweatshirt with matching jogger trousers.</p><p class="pr-price">$6.80<small> / unit</small></p></div>
+          </article>
+          <article class="pr-round" data-name="Black Crop Top &amp; Flared Jeans" data-moq="12" data-price="8.10" data-aos="zoom-in" data-aos-delay="1400">
+            <div class="pr-round-media"><img src="../assets/images/pexels-daniel-duarte-270529097-27785703.webp" alt="Girl in a black crop top and flared jeans" loading="lazy"><span class="pr-badge">MOQ 12</span></div>
+            <div class="pr-round-body"><span class="pr-code">TL-146</span><h3>Black Crop Top &amp; Flared Jeans</h3><p>Long-sleeve crop top with flared denim.</p><p class="pr-price">$8.10<small> / unit</small></p></div>
+          </article>
+          <article class="pr-round" data-name="Denim Jacket &amp; Ripped Jeans" data-moq="12" data-price="9.20" data-aos="zoom-in" data-aos-delay="1540">
+            <div class="pr-round-media"><img src="../assets/images/pexels-daniel-duarte-270529097-27785714.webp" alt="Girl in a denim jacket and ripped wide-leg jeans" loading="lazy"><span class="pr-badge">MOQ 12</span></div>
+            <div class="pr-round-body"><span class="pr-code">TL-147</span><h3>Denim Jacket &amp; Ripped Jeans</h3><p>Denim jacket with distressed wide-leg jeans.</p><p class="pr-price">$9.20<small> / unit</small></p></div>
+          </article>
+          <article class="pr-round" data-name="Striped Baby Set" data-moq="12" data-price="4.60" data-aos="zoom-in" data-aos-delay="1680">
+            <div class="pr-round-media"><img src="../assets/images/pexels-fernanda-neitzel-2155821056-34121887.webp" alt="Striped top, shorts and a black beanie laid flat" loading="lazy"><span class="pr-badge">MOQ 12</span></div>
+            <div class="pr-round-body"><span class="pr-code">TL-148</span><h3>Striped Baby Two-Piece Set</h3><p>Striped cotton top and shorts with a drawstring.</p><p class="pr-price">$4.60<small> / unit</small></p></div>
+          </article>
+          <article class="pr-round" data-name="Red Stripe Tank" data-moq="12" data-price="4.70" data-aos="zoom-in" data-aos-delay="1820">
+            <div class="pr-round-media"><img src="../assets/images/pexels-karola-g-4964275.webp" alt="Red and white striped tank top on a crib rail" loading="lazy"><span class="pr-badge">MOQ 12</span></div>
+            <div class="pr-round-body"><span class="pr-code">TL-149</span><h3>Red Stripe Cotton Tank</h3><p>Soft striped cotton tank with a relaxed fit.</p><p class="pr-price">$4.70<small> / unit</small></p></div>
+          </article>
+          <article class="pr-round" data-name="Leather Biker Jacket" data-moq="12" data-price="9.40" data-aos="zoom-in" data-aos-delay="1960">
+            <div class="pr-round-media"><img src="../assets/images/pexels-koolshooters-7329639.webp" alt="Two kids in a black leather jacket and a light blue sweater" loading="lazy"><span class="pr-badge">MOQ 12</span></div>
+            <div class="pr-round-body"><span class="pr-code">TL-150</span><h3>Leather Biker Jacket</h3><p>Faux-leather biker jacket with zip pockets.</p><p class="pr-price">$9.40<small> / unit</small></p></div>
+          </article>
+        </div>
+      </section>
+      </div>
+      </div>
+    </div>
+
+    <!-- 5. FIT & SIZING: a tape measure draws across the size table -->
+    <section class="section pr-fit-sec">
+      <div class="container pr-fit">
+        <div class="pr-fit-copy">
+          <p class="eyebrow" data-aos="fade-up">Fit &amp; sizing</p>
+          <h2 class="pr-title" data-split>Measure once, <em>order with confidence.</em></h2>
+          <p class="pr-sub" data-aos="fade-up" data-aos-delay="120">Each range is graded on one pattern. Pick a range to see its indicative body measurements.</p>
+          <div class="pr-tabs" role="tablist" aria-label="Size chart by range">
+            <button type="button" class="pr-tab is-on" role="tab" aria-selected="true" data-size="men">Men</button>
+            <button type="button" class="pr-tab" role="tab" aria-selected="false" data-size="women">Women</button>
+            <button type="button" class="pr-tab" role="tab" aria-selected="false" data-size="kids">Kids</button>
+          </div>
+        </div>
+        <div class="pr-table-wrap">
+          <div class="pr-tape" aria-hidden="true"><span id="tapeLine"></span></div>
+          <table class="pr-table" id="sizeTable">
+            <thead><tr><th scope="col">Size</th><th scope="col">Chest (cm)</th><th scope="col">Waist (cm)</th><th scope="col">Hip (cm)</th></tr></thead>
+            <tbody id="sizeBody"></tbody>
+          </table>
+          <p class="pr-fine">Indicative measurements. Final spec sheets ship with every sample.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. FABRICS & CARE: fibre bars fill, one card per fabric -->
+    <section class="section pr-fabric-sec">
+      <div class="container">
+        <header class="pr-head-centre" data-aos="fade-up">
+          <p class="eyebrow">Fabrics &amp; care</p>
+          <h2 class="pr-title" data-split>What it's made from, <em>and how it lasts.</em></h2>
+        </header>
+        <div class="pr-fabrics">
+          <article class="pr-fabric" data-aos="fade-up">
+            <h3>Cotton</h3><p>Everyday tees and shirts. Soft hand, easy to wash.</p>
+            <div class="pr-bar"><span data-w="100"></span></div><small>100% cotton · wash at 40°C</small>
+          </article>
+          <article class="pr-fabric" data-aos="fade-up" data-aos-delay="100">
+            <h3>Knit blend</h3><p>Ribbed and layered knits with stretch recovery.</p>
+            <div class="pr-bar"><span data-w="82"></span></div><small>82% cotton · 18% elastane</small>
+          </article>
+          <article class="pr-fabric" data-aos="fade-up" data-aos-delay="200">
+            <h3>Satin finish</h3><p>Dresses and tops with a fluid drape.</p>
+            <div class="pr-bar"><span data-w="70"></span></div><small>70% polyester · 30% viscose</small>
+          </article>
+          <article class="pr-fabric" data-aos="fade-up" data-aos-delay="300">
+            <h3>Recycled denim</h3><p>Mid-weight denim with a recycled share.</p>
+            <div class="pr-bar"><span data-w="45"></span></div><small>45% recycled cotton</small>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. SAMPLING: a three-step route whose line draws itself as you scroll -->
+    <section class="section pr-steps-sec">
+      <div class="container">
+        <header class="pr-head-centre" data-aos="fade-up">
+          <p class="eyebrow">Sampling</p>
+          <h2 class="pr-title" data-split>See it, touch it, <em>then order.</em></h2>
+          <p class="pr-sub">Every style can be sampled before the first order.</p>
+        </header>
+
+        <div class="pr-route">
+          <span class="pr-route-line" aria-hidden="true"><span id="routeFill"></span></span>
+          <ol class="pr-route-list">
+            <li class="pr-route-step" data-aos="fade-up">
+              <span class="pr-route-icon"><i class="fa-solid fa-swatchbook" aria-hidden="true"></i></span>
+              <span class="pr-route-num">Step 01</span>
+              <h3>Request a sample</h3>
+              <p>Choose the styles and sizes you want to check.</p>
+            </li>
+            <li class="pr-route-step" data-aos="fade-up" data-aos-delay="150">
+              <span class="pr-route-icon"><i class="fa-solid fa-box-open" aria-hidden="true"></i></span>
+              <span class="pr-route-num">Step 02</span>
+              <h3>Receive the kit</h3>
+              <p>Samples arrive with spec sheets and care labels.</p>
+            </li>
+            <li class="pr-route-step" data-aos="fade-up" data-aos-delay="300">
+              <span class="pr-route-icon"><i class="fa-solid fa-file-signature" aria-hidden="true"></i></span>
+              <span class="pr-route-num">Step 03</span>
+              <h3>Confirm your order</h3>
+              <p>Place the order once the fit and fabric are approved.</p>
+            </li>
+          </ol>
+        </div>
+
+        <div class="pr-route-cta" data-aos="fade-up" data-aos-delay="200">
+          <a href="contact.html" class="btn btn-dark">Request Samples</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. CLOSING: a wide photograph and a call to request samples or pricing -->
+    <section class="pr-close-sec">
+      <img class="pr-close-bg" src="../assets/images/pexels-cottonbro-6069766.webp" alt="" loading="lazy" aria-hidden="true">
+      <div class="pr-close-scrim" aria-hidden="true"></div>
+      <div class="container pr-close">
+        <p class="eyebrow pr-light" data-aos="fade-up">Ready to stock</p>
+        <h2 class="pr-close-title" data-split>Request samples. <em>Confirm your range.</em></h2>
+        <div class="hero-actions pr-close-actions" data-aos="fade-up" data-aos-delay="200">
+          <a href="contact.html" class="btn btn-light pr-magnetic">Request Samples</a>
+          <a href="minimum-order.html#quote" class="btn btn-outline-light pr-magnetic">Get a Trade Quote</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+
+
+  <!-- Footer (matches header logo) -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand" data-aos="fade-up" data-aos-delay="0">
+        <a href="index.html" class="logo" aria-label="Threadline Wholesale home">
+          <span class="logo-icon"><i class="fa-solid fa-shirt"></i></span>
+          <span class="logo-text">THREADLINE<small>WHOLESALE</small></span>
+        </a>
+        <p>Trade-focused garment supply for men, women and kids. Quality you can reorder with confidence.</p>
+        <div class="socials">
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+        </div>
+      </div>
+      <div class="footer-col" data-aos="fade-up" data-aos-delay="80">
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="index.html#categories">Men</a></li>
+          <li><a href="index.html#categories">Women</a></li>
+          <li><a href="index.html#categories">Kids</a></li>
+          <li><a href="index.html#catalog">Catalog</a></li>
+        </ul>
+      </div>
+      <div class="footer-col" data-aos="fade-up" data-aos-delay="160">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="index.html#team">Meet the Team</a></li>
+          <li><a href="#">Shipping</a></li>
+          <li><a href="#">Returns Policy</a></li>
+        </ul>
+      </div>
+      <div class="footer-col footer-contact" data-aos="fade-up" data-aos-delay="240">
+        <h4>Contact Us</h4>
+        <ul class="footer-contact-list">
+          <li><i class="fa-solid fa-phone" aria-hidden="true"></i><a href="tel:+919876543210">+91 98765 43210</a></li>
+          <li><i class="fa-solid fa-envelope" aria-hidden="true"></i><a href="mailto:trade@threadline.example">trade@threadline.example</a></li>
+          <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>Your street address, Chennai, Tamil Nadu</span></li>
+        </ul>
+      </div>
+      <div class="footer-cta" data-aos="fade-up" data-aos-delay="320">
+        <p class="footer-eyebrow">Let's build your range</p>
+        <p class="footer-headline">Stock your racks with confidence.</p>
+        <a href="contact.html" class="footer-cta-btn">Request samples <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>&copy; 2026 Threadline Wholesale. All rights reserved.</span>
+      <span class="footer-legal"><a href="#">Privacy</a> <a href="#">Terms</a></span>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- Scripts: GSAP, ScrollTrigger, AOS, Lenis (in this order), then main.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

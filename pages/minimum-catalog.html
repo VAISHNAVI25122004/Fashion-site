@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+  <link rel="icon" type="image/png" href="../assets/images/favicon.png">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minimum Catalog | Threadline Wholesale</title>
+  <meta name="description" content="Browse every Threadline style with its minimum and unit price. Filter, search, build a bundle and request sample kits.">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome (icons only) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- AOS 2.3.4 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+
+  <!-- Project styles -->
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/dark-mode.css">
+  <link rel="stylesheet" href="../assets/css/rtl.css">
+</head>
+<body>
+
+  <!-- Premium page loader: a brand mark draws in, then two curtain panels part to reveal the page -->
+  <div class="page-loader" id="pageLoader" aria-hidden="true">
+    <div class="pl-panel pl-top"></div>
+    <div class="pl-panel pl-bottom"></div>
+    <div class="pl-center">
+      <div class="pl-mark">
+        <svg class="pl-ring" viewBox="0 0 120 120" aria-hidden="true" focusable="false"><circle cx="60" cy="60" r="56"/></svg>
+        <span class="pl-icon"><i class="fa-solid fa-shirt"></i></span>
+      </div>
+      <p class="pl-word">Threadline</p>
+      <p class="pl-sub">Wholesale</p>
+    </div>
+    <div class="pl-foot">
+      <div class="pl-track"><span class="pl-bar" id="plBar"></span></div>
+      <p class="pl-count"><span id="cutPercent">0</span>%</p>
+    </div>
+  </div>
+
+  <!-- Reading progress bar -->
+  <div class="progress-bar" aria-hidden="true"></div>
+
+  <!-- Announcement bar -->
+  <div class="top-bar">
+    <span>FREE SHIPPING ON BULK ORDERS OVER $1,500</span>
+    <span class="top-bar-sep">|</span>
+    <span>MOQ FROM 12 PIECES PER STYLE</span>
+  </div>
+
+  <!-- Header (sticky) -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="index.html" class="logo" aria-label="Threadline Wholesale home">
+        <span class="logo-icon"><i class="fa-solid fa-shirt"></i></span>
+        <span class="logo-text">THREADLINE<small>WHOLESALE</small></span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+        <div class="nav-drop" data-drop>
+          <button class="nav-drop-btn " type="button" aria-expanded="false" aria-controls="homeMenu">Home <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></button>
+          <div class="nav-drop-menu" id="homeMenu">
+            <a href="index.html">Home 1</a>
+            <a href="home-2.html">Home 2</a>
+          </div>
+        </div>
+        <a href="about.html">Our Story</a>
+        <div class="nav-drop" data-drop>
+          <button class="nav-drop-btn " type="button" aria-expanded="false" aria-controls="productsMenu">Products <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></button>
+          <div class="nav-drop-menu" id="productsMenu">
+            <a href="products.html#top">All Products</a>
+            <a href="products.html#men">Men</a>
+            <a href="products.html#women">Women</a>
+            <a href="products.html#kids">Kids</a>
+          </div>
+        </div>
+        <a href="minimum-catalog.html" class="active" aria-current="page">Catalog</a>
+        <a href="minimum-order.html">Orders</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="header-toggle" id="themeToggle" type="button" aria-label="Toggle dark mode" title="Dark mode">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+        <button class="header-toggle dir-toggle" id="dirToggle" type="button" aria-label="Switch to right-to-left layout" title="Switch layout direction">
+          <span class="dir-label">RTL</span>
+        </button>
+        <a href="contact.html#enquiry-form" class="btn btn-dark header-cta">Request Quote</a>
+        <button class="icon-btn menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+<main id="mcPage" class="mc-page">
+
+    <!-- 1. HERO: a search-led opening with live category chips -->
+    <section class="hero mc-hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow" data-aos="fade-up">Minimum Catalog</p>
+          <h1 class="hero-title" data-split>Every style, <em>with its minimum.</em></h1>
+          <p class="hero-text" data-aos="fade-up" data-aos-delay="200">Search the range, filter by category and see each style's minimum and unit price before you add it to an order.</p>
+          <div class="mc-search" data-aos="fade-up" data-aos-delay="280">
+            <label class="visually-hidden" for="catSearch">Search styles</label>
+            <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+            <input id="catSearch" type="search" placeholder="Search by name or code" autocomplete="off">
+          </div>
+          <div class="mc-chips" data-aos="fade-up" data-aos-delay="340" role="group" aria-label="Filter by category">
+            <button class="cc-chip is-on" type="button" data-filter="all">All</button><button class="cc-chip" type="button" data-filter="men">Men</button><button class="cc-chip" type="button" data-filter="women">Women</button><button class="cc-chip" type="button" data-filter="kids">Kids</button><button class="cc-chip" type="button" data-filter="workwear">Workwear</button>
+          </div>
+        </div>
+        <div class="mc-hv" data-aos="fade-left" data-aos-delay="150">
+          <figure class="mc-hv-main">
+            <img src="../assets/images/pexels-tima-miroshnichenko-7202771.webp" alt="Three women in pink and grey tailored suits">
+            <figcaption class="mc-hv-ticket">
+              <span class="mc-hv-tag">Style TL-104</span>
+              <strong>Tailored Blazer</strong>
+              <span class="mc-hv-figs">
+                <span><small>Minimum</small><b>6 pcs</b></span>
+                <span><small>Unit price</small><b>$18.90</b></span>
+              </span>
+            </figcaption>
+          </figure>
+          <div class="mc-hv-tiles">
+            <a class="mc-hv-tile" href="#catalog">
+              <img src="../assets/images/pexels-shvetsa-5325696.webp" alt="Group in denim outfits" loading="lazy">
+              <span><strong>Men</strong><small>From 6 pcs</small></span>
+            </a>
+            <a class="mc-hv-tile" href="#catalog">
+              <img src="../assets/images/pexels-ron-lach-8386669.webp" alt="Two women choosing clothes on a rail" loading="lazy">
+              <span><strong>Women</strong><small>From 12 pcs</small></span>
+            </a>
+            <a class="mc-hv-tile" href="#catalog">
+              <img src="../assets/images/pexels-shkrabaanthony-7081122.webp" alt="Group wearing colourful knitwear" loading="lazy">
+              <span><strong>Kids</strong><small>From 12 pcs</small></span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. LOOKBOOK GRID: cards with minimum stamps that reflow on filter -->
+    <section class="section mc-grid-sec" id="catalog">
+      <div class="container">
+        <header class="mc-head">
+          <div><p class="eyebrow" data-aos="fade-up">The lookbook</p><h2 class="mc-title" data-split>Filter the range, <em>see the minimum.</em></h2></div>
+          <p class="mc-count" aria-live="polite"><span id="mcCount">9</span> styles shown</p>
+        </header>
+        <div class="cg-grid" id="cgGrid">
+          <article class="cg-card" data-cat="women" data-name="ribbed knit tank" data-aos="fade-up" data-aos-delay="0">
+            <figure class="cg-media"><img src="../assets/images/pexels-arina-krasnikova-5418887.webp" alt="Two women choosing clothes in a boutique" loading="lazy"><span class="cg-stamp"><strong>12</strong><small>MIN</small></span></figure>
+            <div class="cg-body"><p class="cg-code">TL-101</p><h3>Ribbed Knit Tank</h3><p class="cg-meta">Women · MOQ 12</p><p class="cg-price">$6.80 <span>/ unit</span></p></div>
+          </article>
+          <article class="cg-card" data-cat="women" data-name="satin slip dress" data-aos="fade-up" data-aos-delay="90">
+            <figure class="cg-media"><img src="../assets/images/pexels-arina-krasnikova-5424922.webp" alt="Woman choosing a garment in a boutique" loading="lazy"><span class="cg-stamp"><strong>12</strong><small>MIN</small></span></figure>
+            <div class="cg-body"><p class="cg-code">TL-102</p><h3>Satin Slip Dress</h3><p class="cg-meta">Women · MOQ 12</p><p class="cg-price">$9.40 <span>/ unit</span></p></div>
+          </article>
+          <article class="cg-card" data-cat="women" data-name="wide leg trousers" data-aos="fade-up" data-aos-delay="180">
+            <figure class="cg-media"><img src="../assets/images/pexels-ron-lach-8386669.webp" alt="Two women choosing clothes on a rail" loading="lazy"><span class="cg-stamp"><strong>12</strong><small>MIN</small></span></figure>
+            <div class="cg-body"><p class="cg-code">TL-103</p><h3>Wide Leg Trousers</h3><p class="cg-meta">Women · MOQ 12</p><p class="cg-price">$11.20 <span>/ unit</span></p></div>
+          </article>
+          <article class="cg-card" data-cat="men" data-name="tailored blazer" data-aos="fade-up" data-aos-delay="0">
+            <figure class="cg-media"><img src="../assets/images/pexels-arina-krasnikova-5418934.webp" alt="Woman in a black dress handling a garment" loading="lazy"><span class="cg-stamp"><strong>6</strong><small>MIN</small></span></figure>
+            <div class="cg-body"><p class="cg-code">TL-104</p><h3>Tailored Blazer</h3><p class="cg-meta">Men · MOQ 6</p><p class="cg-price">$18.90 <span>/ unit</span></p></div>
+          </article>
+          <article class="cg-card" data-cat="men" data-name="denim work shirt" data-aos="fade-up" data-aos-delay="90">
+            <figure class="cg-media"><img src="../assets/images/pexels-shvetsa-5325696.webp" alt="Group of young people in denim outfits" loading="lazy"><span class="cg-stamp"><strong>12</strong><small>MIN</small></span></figure>
+            <div class="cg-body"><p class="cg-code">TL-105</p><h3>Denim Work Shirt</h3><p class="cg-meta">Men · MOQ 12</p><p class="cg-price">$12.60 <span>/ unit</span></p></div>
+          </article>
+          <article class="cg-card" data-cat="kids" data-name="everyday kids tee" data-aos="fade-up" data-aos-delay="180">
+            <figure class="cg-media"><img src="../assets/images/pexels-shkrabaanthony-7081104.webp" alt="Group wearing knitwear" loading="lazy"><span class="cg-stamp"><strong>12</strong><small>MIN</small></span></figure>
+            <div class="cg-body"><p class="cg-code">TL-106</p><h3>Everyday Kids Tee</h3><p class="cg-meta">Kids · MOQ 12</p><p class="cg-price">$4.90 <span>/ unit</span></p></div>
+          </article>
+          <article class="cg-card" data-cat="kids" data-name="kids knit set" data-aos="fade-up" data-aos-delay="0">
+            <figure class="cg-media"><img src="../assets/images/pexels-shkrabaanthony-7081122.webp" alt="Group wearing colourful knitwear" loading="lazy"><span class="cg-stamp"><strong>12</strong><small>MIN</small></span></figure>
+            <div class="cg-body"><p class="cg-code">TL-107</p><h3>Kids Knit Set</h3><p class="cg-meta">Kids · MOQ 12</p><p class="cg-price">$5.60 <span>/ unit</span></p></div>
+          </article>
+          <article class="cg-card" data-cat="workwear" data-name="workwear jacket" data-aos="fade-up" data-aos-delay="90">
+            <figure class="cg-media"><img src="../assets/images/pexels-cottonbro-5319503.webp" alt="Outerwear and knitwear on a rail" loading="lazy"><span class="cg-stamp"><strong>12</strong><small>MIN</small></span></figure>
+            <div class="cg-body"><p class="cg-code">TL-108</p><h3>Workwear Jacket</h3><p class="cg-meta">Workwear · MOQ 12</p><p class="cg-price">$8.20 <span>/ unit</span></p></div>
+          </article>
+          <article class="cg-card" data-cat="women" data-name="layered knit" data-aos="fade-up" data-aos-delay="180">
+            <figure class="cg-media"><img src="../assets/images/pexels-cottonbro-9834926.webp" alt="Woman in an orange suit walking outdoors" loading="lazy"><span class="cg-stamp"><strong>12</strong><small>MIN</small></span></figure>
+            <div class="cg-body"><p class="cg-code">TL-109</p><h3>Layered Knit</h3><p class="cg-meta">Women · MOQ 12</p><p class="cg-price">$9.90 <span>/ unit</span></p></div>
+          </article>
+        </div>
+        <p class="mc-empty" id="mcEmpty" hidden>No styles match. Try another search or category.</p>
+      </div>
+    </section>
+
+    <!-- 4. INDEX: an editorial list; a photograph follows the cursor -->
+    <section class="section mc-index-sec">
+      <div class="container">
+        <header class="mc-head">
+          <div><p class="eyebrow" data-aos="fade-up">The full index</p><h2 class="mc-title" data-split>Hover a line, <em>see the piece.</em></h2></div>
+        </header>
+        <ul class="cx-list" id="cxList">
+          <li class="cx-head"><span>Code</span><span>Style</span><span>Category</span><span>Minimum</span><span>Unit</span></li>
+          <li class="cx-row" data-cat="women" data-name="ribbed knit tank" data-img="../assets/images/pexels-arina-krasnikova-5418887.webp" data-alt="Two women choosing clothes in a boutique">
+            <span class="cx-code">TL-101</span><span class="cx-name">Ribbed Knit Tank</span><span class="cx-cat">Women</span><span class="cx-moq">MOQ 12</span><span class="cx-price">$6.80</span>
+          </li>
+          <li class="cx-row" data-cat="women" data-name="satin slip dress" data-img="../assets/images/pexels-arina-krasnikova-5424922.webp" data-alt="Woman choosing a garment in a boutique">
+            <span class="cx-code">TL-102</span><span class="cx-name">Satin Slip Dress</span><span class="cx-cat">Women</span><span class="cx-moq">MOQ 12</span><span class="cx-price">$9.40</span>
+          </li>
+          <li class="cx-row" data-cat="women" data-name="wide leg trousers" data-img="../assets/images/pexels-ron-lach-8386669.webp" data-alt="Two women choosing clothes on a rail">
+            <span class="cx-code">TL-103</span><span class="cx-name">Wide Leg Trousers</span><span class="cx-cat">Women</span><span class="cx-moq">MOQ 12</span><span class="cx-price">$11.20</span>
+          </li>
+          <li class="cx-row" data-cat="men" data-name="tailored blazer" data-img="../assets/images/pexels-arina-krasnikova-5418934.webp" data-alt="Woman in a black dress handling a garment">
+            <span class="cx-code">TL-104</span><span class="cx-name">Tailored Blazer</span><span class="cx-cat">Men</span><span class="cx-moq">MOQ 6</span><span class="cx-price">$18.90</span>
+          </li>
+          <li class="cx-row" data-cat="men" data-name="denim work shirt" data-img="../assets/images/pexels-shvetsa-5325696.webp" data-alt="Group of young people in denim outfits">
+            <span class="cx-code">TL-105</span><span class="cx-name">Denim Work Shirt</span><span class="cx-cat">Men</span><span class="cx-moq">MOQ 12</span><span class="cx-price">$12.60</span>
+          </li>
+          <li class="cx-row" data-cat="kids" data-name="everyday kids tee" data-img="../assets/images/pexels-shkrabaanthony-7081104.webp" data-alt="Group wearing knitwear">
+            <span class="cx-code">TL-106</span><span class="cx-name">Everyday Kids Tee</span><span class="cx-cat">Kids</span><span class="cx-moq">MOQ 12</span><span class="cx-price">$4.90</span>
+          </li>
+          <li class="cx-row" data-cat="kids" data-name="kids knit set" data-img="../assets/images/pexels-shkrabaanthony-7081122.webp" data-alt="Group wearing colourful knitwear">
+            <span class="cx-code">TL-107</span><span class="cx-name">Kids Knit Set</span><span class="cx-cat">Kids</span><span class="cx-moq">MOQ 12</span><span class="cx-price">$5.60</span>
+          </li>
+          <li class="cx-row" data-cat="workwear" data-name="workwear jacket" data-img="../assets/images/pexels-cottonbro-5319503.webp" data-alt="Outerwear and knitwear on a rail">
+            <span class="cx-code">TL-108</span><span class="cx-name">Workwear Jacket</span><span class="cx-cat">Workwear</span><span class="cx-moq">MOQ 12</span><span class="cx-price">$8.20</span>
+          </li>
+          <li class="cx-row" data-cat="women" data-name="layered knit" data-img="../assets/images/pexels-cottonbro-9834926.webp" data-alt="Woman in an orange suit walking outdoors">
+            <span class="cx-code">TL-109</span><span class="cx-name">Layered Knit</span><span class="cx-cat">Women</span><span class="cx-moq">MOQ 12</span><span class="cx-price">$9.90</span>
+          </li>
+          <li class="cx-row" data-cat="men" data-name="outerwear shell" data-img="../assets/images/pexels-sabbythefreeelf-37080686.webp" data-alt="A bright store with rails of garments">
+            <span class="cx-code">TL-110</span><span class="cx-name">Outerwear Shell</span><span class="cx-cat">Men</span><span class="cx-moq">MOQ 6</span><span class="cx-price">$21.40</span>
+          </li>
+        </ul>
+        <div class="cx-preview" id="cxPreview" aria-hidden="true"><img src="../assets/images/pexels-arina-krasnikova-5418887.webp" alt=""></div>
+      </div>
+    </section>
+
+    <!-- 5. PACKS: a horizontal carousel of pack cards with scroll parallax -->
+    <section class="section mc-packs-sec">
+      <div class="container">
+        <header class="mc-head mc-head-tight">
+          <div><p class="eyebrow" data-aos="fade-up">Packs</p><h2 class="mc-title" data-split>Packs that <em>sell through.</em></h2></div>
+          <div class="cp-nav"><button type="button" class="cp-prev" aria-label="Previous pack"><i class="fa-solid fa-arrow-left"></i></button><button type="button" class="cp-next" aria-label="Next pack"><i class="fa-solid fa-arrow-right"></i></button></div>
+        </header>
+      </div>
+      <div class="cp-track" id="cpTrack" tabindex="0" aria-label="Pack carousel">
+          <article class="cp-card" data-aos="fade-up" data-aos-delay="0">
+            <figure class="cp-media"><img src="../assets/images/pexels-biravencrow-33327425.webp" alt="Store floor with framed prints and hanging garments" loading="lazy"></figure>
+            <div class="cp-body"><p class="cp-cat">Workwear</p><h3>Retail Core Range</h3><p class="cp-pcs">24 pcs per carton</p><p class="cp-price">From $8.20 <span>/ unit</span></p></div>
+          </article>
+          <article class="cp-card" data-aos="fade-up" data-aos-delay="80">
+            <figure class="cp-media"><img src="../assets/images/pexels-arina-krasnikova-5418887.webp" alt="Two women in a boutique choosing clothes" loading="lazy"></figure>
+            <div class="cp-body"><p class="cp-cat">Women</p><h3>Spring Essentials</h3><p class="cp-pcs">12 pcs per style</p><p class="cp-price">From $6.80 <span>/ unit</span></p></div>
+          </article>
+          <article class="cp-card" data-aos="fade-up" data-aos-delay="160">
+            <figure class="cp-media"><img src="../assets/images/pexels-shkrabaanthony-7081104.webp" alt="Group wearing knitwear" loading="lazy"></figure>
+            <div class="cp-body"><p class="cp-cat">Kids</p><h3>Little Ones Edit</h3><p class="cp-pcs">12 pcs per style</p><p class="cp-price">From $4.90 <span>/ unit</span></p></div>
+          </article>
+          <article class="cp-card" data-aos="fade-up" data-aos-delay="240">
+            <figure class="cp-media"><img src="../assets/images/pexels-cottonbro-5319503.webp" alt="Outerwear and knitwear on a rail" loading="lazy"></figure>
+            <div class="cp-body"><p class="cp-cat">Men</p><h3>Studio Outerwear</h3><p class="cp-pcs">6 pcs per style</p><p class="cp-price">From $18.90 <span>/ unit</span></p></div>
+          </article>
+      </div>
+      <div class="container"><div class="cp-bar" aria-hidden="true"><span id="cpBar"></span></div></div>
+    </section>
+
+    <!-- 6. SIZE RUN: a heat matrix that fills cell by cell as you scroll -->
+    <section class="section mc-size-sec">
+      <div class="container mc-size">
+        <div class="mc-size-copy">
+          <p class="eyebrow" data-aos="fade-up">Size runs</p>
+          <h2 class="mc-title" data-split>Sizes that <em>fill out.</em></h2>
+          <p class="mc-sub" data-aos="fade-up" data-aos-delay="120">Typical pieces per size in a standard run. Cells darken with the quantity, so the balance of a run reads at a glance.</p>
+          <p class="mc-fine" data-aos="fade-up">Indicative run. Your size split is agreed on the order.</p>
+        </div>
+        <div class="sr-board" id="srBoard">
+          <div class="sr-head"><span class="sr-corner">Style</span><div class="sr-sizes"><span>XS</span><span>S</span><span>M</span><span>L</span><span>XL</span><span>XXL</span></div></div>
+          <div class="sr-row"><div class="sr-name"><p class="sr-code">TL-101</p><p>Ribbed Knit Tank</p></div><div class="sr-cells"><i class="sr-cell" style="--q:2" data-q="2"><b>2</b></i><i class="sr-cell" style="--q:5" data-q="5"><b>5</b></i><i class="sr-cell" style="--q:8" data-q="8"><b>8</b></i><i class="sr-cell" style="--q:10" data-q="10"><b>10</b></i><i class="sr-cell" style="--q:6" data-q="6"><b>6</b></i><i class="sr-cell" style="--q:3" data-q="3"><b>3</b></i></div></div>
+          <div class="sr-row"><div class="sr-name"><p class="sr-code">TL-102</p><p>Satin Slip Dress</p></div><div class="sr-cells"><i class="sr-cell" style="--q:1" data-q="1"><b>1</b></i><i class="sr-cell" style="--q:4" data-q="4"><b>4</b></i><i class="sr-cell" style="--q:7" data-q="7"><b>7</b></i><i class="sr-cell" style="--q:9" data-q="9"><b>9</b></i><i class="sr-cell" style="--q:5" data-q="5"><b>5</b></i><i class="sr-cell" style="--q:2" data-q="2"><b>2</b></i></div></div>
+          <div class="sr-row"><div class="sr-name"><p class="sr-code">TL-104</p><p>Tailored Blazer</p></div><div class="sr-cells"><i class="sr-cell" style="--q:0" data-q="0"><b>0</b></i><i class="sr-cell" style="--q:2" data-q="2"><b>2</b></i><i class="sr-cell" style="--q:4" data-q="4"><b>4</b></i><i class="sr-cell" style="--q:4" data-q="4"><b>4</b></i><i class="sr-cell" style="--q:3" data-q="3"><b>3</b></i><i class="sr-cell" style="--q:1" data-q="1"><b>1</b></i></div></div>
+          <div class="sr-row"><div class="sr-name"><p class="sr-code">TL-108</p><p>Workwear Jacket</p></div><div class="sr-cells"><i class="sr-cell" style="--q:3" data-q="3"><b>3</b></i><i class="sr-cell" style="--q:6" data-q="6"><b>6</b></i><i class="sr-cell" style="--q:9" data-q="9"><b>9</b></i><i class="sr-cell" style="--q:9" data-q="9"><b>9</b></i><i class="sr-cell" style="--q:6" data-q="6"><b>6</b></i><i class="sr-cell" style="--q:4" data-q="4"><b>4</b></i></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. BUNDLE BUILDER: pick styles, step quantities, see the order total -->
+    <section class="section mc-bundle-sec">
+      <div class="container mc-bundle">
+        <div class="mc-bundle-copy">
+          <p class="eyebrow" data-aos="fade-up">Bundle builder</p>
+          <h2 class="mc-title" data-split>Add styles, <em>check the minimums.</em></h2>
+          <p class="mc-sub" data-aos="fade-up" data-aos-delay="120">Each line must meet its own minimum. The bundle total updates as you go.</p>
+          <form class="mc-bundle-form" id="bundleForm" novalidate>
+            <div class="mc-bundle-line" data-line>
+              <div class="form-group"><label for="bl1">Style</label><select id="bl1" class="bl-style"><option value="TL-101" data-moq="12" data-price="6.80" selected>Ribbed Knit Tank · MOQ 12 · $6.80</option><option value="TL-102" data-moq="12" data-price="9.40">Satin Slip Dress · MOQ 12 · $9.40</option><option value="TL-103" data-moq="12" data-price="11.20">Wide Leg Trousers · MOQ 12 · $11.20</option><option value="TL-104" data-moq="6" data-price="18.90">Tailored Blazer · MOQ 6 · $18.90</option><option value="TL-105" data-moq="12" data-price="12.60">Denim Work Shirt · MOQ 12 · $12.60</option><option value="TL-106" data-moq="12" data-price="4.90">Everyday Kids Tee · MOQ 12 · $4.90</option><option value="TL-107" data-moq="12" data-price="5.60">Kids Knit Set · MOQ 12 · $5.60</option><option value="TL-108" data-moq="12" data-price="8.20">Workwear Jacket · MOQ 12 · $8.20</option><option value="TL-109" data-moq="12" data-price="9.90">Layered Knit · MOQ 12 · $9.90</option><option value="TL-110" data-moq="6" data-price="21.40">Outerwear Shell · MOQ 6 · $21.40</option></select><span class="error-msg" data-error-for="bl1"></span></div>
+              <div class="form-group"><label for="bq1">Pieces</label><input id="bq1" class="bl-qty" type="text" inputmode="numeric" value="12"><span class="error-msg" data-error-for="bq1"></span></div>
+            </div>
+            <div class="mc-bundle-line" data-line>
+              <div class="form-group"><label for="bl2">Style</label><select id="bl2" class="bl-style"><option value="TL-101" data-moq="12" data-price="6.80">Ribbed Knit Tank · MOQ 12 · $6.80</option><option value="TL-102" data-moq="12" data-price="9.40" selected>Satin Slip Dress · MOQ 12 · $9.40</option><option value="TL-103" data-moq="12" data-price="11.20">Wide Leg Trousers · MOQ 12 · $11.20</option><option value="TL-104" data-moq="6" data-price="18.90">Tailored Blazer · MOQ 6 · $18.90</option><option value="TL-105" data-moq="12" data-price="12.60">Denim Work Shirt · MOQ 12 · $12.60</option><option value="TL-106" data-moq="12" data-price="4.90">Everyday Kids Tee · MOQ 12 · $4.90</option><option value="TL-107" data-moq="12" data-price="5.60">Kids Knit Set · MOQ 12 · $5.60</option><option value="TL-108" data-moq="12" data-price="8.20">Workwear Jacket · MOQ 12 · $8.20</option><option value="TL-109" data-moq="12" data-price="9.90">Layered Knit · MOQ 12 · $9.90</option><option value="TL-110" data-moq="6" data-price="21.40">Outerwear Shell · MOQ 6 · $21.40</option></select><span class="error-msg" data-error-for="bl2"></span></div>
+              <div class="form-group"><label for="bq2">Pieces</label><input id="bq2" class="bl-qty" type="text" inputmode="numeric" value="12"><span class="error-msg" data-error-for="bq2"></span></div>
+            </div>
+            <div class="mc-bundle-line" data-line>
+              <div class="form-group"><label for="bl3">Style</label><select id="bl3" class="bl-style"><option value="TL-101" data-moq="12" data-price="6.80">Ribbed Knit Tank · MOQ 12 · $6.80</option><option value="TL-102" data-moq="12" data-price="9.40">Satin Slip Dress · MOQ 12 · $9.40</option><option value="TL-103" data-moq="12" data-price="11.20">Wide Leg Trousers · MOQ 12 · $11.20</option><option value="TL-104" data-moq="6" data-price="18.90" selected>Tailored Blazer · MOQ 6 · $18.90</option><option value="TL-105" data-moq="12" data-price="12.60">Denim Work Shirt · MOQ 12 · $12.60</option><option value="TL-106" data-moq="12" data-price="4.90">Everyday Kids Tee · MOQ 12 · $4.90</option><option value="TL-107" data-moq="12" data-price="5.60">Kids Knit Set · MOQ 12 · $5.60</option><option value="TL-108" data-moq="12" data-price="8.20">Workwear Jacket · MOQ 12 · $8.20</option><option value="TL-109" data-moq="12" data-price="9.90">Layered Knit · MOQ 12 · $9.90</option><option value="TL-110" data-moq="6" data-price="21.40">Outerwear Shell · MOQ 6 · $21.40</option></select><span class="error-msg" data-error-for="bl3"></span></div>
+              <div class="form-group"><label for="bq3">Pieces</label><input id="bq3" class="bl-qty" type="text" inputmode="numeric" value="6"><span class="error-msg" data-error-for="bq3"></span></div>
+            </div>
+          </form>
+        </div>
+        <aside class="mc-bundle-total" aria-live="polite">
+          <p class="mc-tt-label">Bundle total</p>
+          <p class="mc-tt-num"><span class="mc-cur">$</span><span id="bTotal">0</span></p>
+          <ul class="mc-tt-lines" id="bLines"></ul>
+          <p class="mc-tt-note" id="bNote">Enter pieces for each style.</p>
+          <a class="btn btn-dark mc-tt-cta" href="minimum-order.html#quote">Take this to a quote</a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 9. SAMPLE KITS: cards that turn over to show what is inside -->
+    <section class="section mc-kits-sec">
+      <div class="container">
+        <header class="mc-head mc-head-tight">
+          <div><p class="eyebrow" data-aos="fade-up">Sample kits</p><h2 class="mc-title" data-split>Turn a card <em>to see inside.</em></h2></div>
+        </header>
+        <div class="ck-grid">
+          <div class="ck-card" data-aos="fade-up" data-aos-delay="0" tabindex="0" aria-label="Men's sample kit">
+            <div class="ck-inner">
+              <div class="ck-face ck-front"><figure><img src="../assets/images/pexels-cottonbro-7969812.webp" alt="Four friends in colourful outfits in a studio" loading="lazy"></figure><div class="ck-caption"><p class="cp-cat">Men</p><h3>Men's sample kit</h3></div></div>
+              <div class="ck-face ck-back"><p class="cp-cat">Contents</p><h3>Men's sample kit</h3><p>Four core styles, sized S to XL, shipped in a single box.</p><a class="btn btn-light" href="contact.html">Request this kit</a></div>
+            </div>
+          </div>
+          <div class="ck-card" data-aos="fade-up" data-aos-delay="120" tabindex="0" aria-label="Women's sample kit">
+            <div class="ck-inner">
+              <div class="ck-face ck-front"><figure><img src="../assets/images/julee-juu-vqZ-1ya53xk-unsplash.webp" alt="A rail of shirts in a boutique" loading="lazy"></figure><div class="ck-caption"><p class="cp-cat">Women</p><h3>Women's sample kit</h3></div></div>
+              <div class="ck-face ck-back"><p class="cp-cat">Contents</p><h3>Women's sample kit</h3><p>Four best-selling styles in the season's core colours.</p><a class="btn btn-light" href="contact.html">Request this kit</a></div>
+            </div>
+          </div>
+          <div class="ck-card" data-aos="fade-up" data-aos-delay="240" tabindex="0" aria-label="Kids' sample kit">
+            <div class="ck-inner">
+              <div class="ck-face ck-front"><figure><img src="../assets/images/pexels-shvetsa-5325696.webp" alt="Group of young people in denim outfits" loading="lazy"></figure><div class="ck-caption"><p class="cp-cat">Kids</p><h3>Kids' sample kit</h3></div></div>
+              <div class="ck-face ck-back"><p class="cp-cat">Contents</p><h3>Kids' sample kit</h3><p>Four everyday styles, sized from toddler to age 12.</p><a class="btn btn-light" href="contact.html">Request this kit</a></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. CLOSING: a rotating ring and a call to request the full catalogue -->
+    <section class="mc-cta-sec">
+      <div class="container mc-cta">
+        <div class="mc-cta-visual" data-aos="fade-right">
+          <figure class="mc-cta-photo"><img src="../assets/images/pexels-ivan-s-7671168.webp" alt="Rails of garments in a trade showroom" loading="lazy"></figure>
+          <div class="mc-ring" aria-hidden="true">
+            <svg viewBox="0 0 320 320"><defs><path id="ringPath" d="M160,160 m-132,0 a132,132 0 1,1 264,0 a132,132 0 1,1 -264,0"/></defs><text><textPath href="#ringPath" textLength="820" lengthAdjust="spacing">FULL CATALOGUE · MINIMUMS · UNIT PRICES · TRADE TERMS · </textPath></text></svg>
+            <span><i class="fa-solid fa-arrow-down"></i></span>
+          </div>
+        </div>
+        <div class="mc-cta-copy">
+          <p class="eyebrow" data-aos="fade-up">The full catalogue</p>
+          <h2 class="mc-cta-title" data-split>Send us the list. <em>We'll price the rest.</em></h2>
+          <p class="mc-cta-sub" data-aos="fade-up" data-aos-delay="150">Request the complete catalogue with minimums and unit prices, and a trade contact to walk you through it.</p>
+          <div class="mc-cta-actions" data-aos="fade-up" data-aos-delay="250">
+            <a class="btn btn-dark mc-magnetic" href="contact.html">Request the Catalogue</a>
+            <a class="btn btn-outline-dark mc-magnetic" href="minimum-order.html">See Minimums &amp; Pricing</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+
+
+  <!-- Footer (matches header logo) -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand" data-aos="fade-up" data-aos-delay="0">
+        <a href="index.html" class="logo" aria-label="Threadline Wholesale home">
+          <span class="logo-icon"><i class="fa-solid fa-shirt"></i></span>
+          <span class="logo-text">THREADLINE<small>WHOLESALE</small></span>
+        </a>
+        <p>Trade-focused garment supply for men, women and kids. Quality you can reorder with confidence.</p>
+        <div class="socials">
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+        </div>
+      </div>
+      <div class="footer-col" data-aos="fade-up" data-aos-delay="80">
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="index.html#categories">Men</a></li>
+          <li><a href="index.html#categories">Women</a></li>
+          <li><a href="index.html#categories">Kids</a></li>
+          <li><a href="index.html#catalog">Catalog</a></li>
+        </ul>
+      </div>
+      <div class="footer-col" data-aos="fade-up" data-aos-delay="160">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="index.html#team">Meet the Team</a></li>
+          <li><a href="#">Shipping</a></li>
+          <li><a href="#">Returns Policy</a></li>
+        </ul>
+      </div>
+      <div class="footer-col footer-contact" data-aos="fade-up" data-aos-delay="240">
+        <h4>Contact Us</h4>
+        <ul class="footer-contact-list">
+          <li><i class="fa-solid fa-phone" aria-hidden="true"></i><a href="tel:+919876543210">+91 98765 43210</a></li>
+          <li><i class="fa-solid fa-envelope" aria-hidden="true"></i><a href="mailto:trade@threadline.example">trade@threadline.example</a></li>
+          <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>Your street address, Chennai, Tamil Nadu</span></li>
+        </ul>
+      </div>
+      <div class="footer-cta" data-aos="fade-up" data-aos-delay="320">
+        <p class="footer-eyebrow">Let's build your range</p>
+        <p class="footer-headline">Stock your racks with confidence.</p>
+        <a href="contact.html" class="footer-cta-btn">Request samples <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>&copy; 2026 Threadline Wholesale. All rights reserved.</span>
+      <span class="footer-legal"><a href="#">Privacy</a> <a href="#">Terms</a></span>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- Scripts: GSAP, ScrollTrigger, AOS, Lenis (in this order), then main.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

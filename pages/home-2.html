@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+  <link rel="icon" type="image/png" href="../assets/images/favicon.png">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home 2 | Threadline Wholesale</title>
+  <meta name="description" content="Threadline Wholesale home 2: a more animated edition with live trade pricing, a range index, a pinned scene reel and a trade-account form.">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome (icons only) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- AOS 2.3.4 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+
+  <!-- Project styles -->
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/dark-mode.css">
+  <link rel="stylesheet" href="../assets/css/rtl.css">
+</head>
+<body>
+
+  <!-- Premium page loader: a brand mark draws in, then two curtain panels part to reveal the page -->
+  <div class="page-loader" id="pageLoader" aria-hidden="true">
+    <div class="pl-panel pl-top"></div>
+    <div class="pl-panel pl-bottom"></div>
+    <div class="pl-center">
+      <div class="pl-mark">
+        <svg class="pl-ring" viewBox="0 0 120 120" aria-hidden="true" focusable="false"><circle cx="60" cy="60" r="56"/></svg>
+        <span class="pl-icon"><i class="fa-solid fa-shirt"></i></span>
+      </div>
+      <p class="pl-word">Threadline</p>
+      <p class="pl-sub">Wholesale</p>
+    </div>
+    <div class="pl-foot">
+      <div class="pl-track"><span class="pl-bar" id="plBar"></span></div>
+      <p class="pl-count"><span id="cutPercent">0</span>%</p>
+    </div>
+  </div>
+
+  <!-- Reading progress bar -->
+  <div class="progress-bar" aria-hidden="true"></div>
+
+  <!-- Announcement bar -->
+  <div class="top-bar">
+    <span>FREE SHIPPING ON BULK ORDERS OVER $1,500</span>
+    <span class="top-bar-sep">|</span>
+    <span>MOQ FROM 12 PIECES PER STYLE</span>
+  </div>
+
+  <!-- Header (sticky) -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="index.html" class="logo" aria-label="Threadline Wholesale home">
+        <span class="logo-icon"><i class="fa-solid fa-shirt"></i></span>
+        <span class="logo-text">THREADLINE<small>WHOLESALE</small></span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+        <div class="nav-drop" data-drop>
+          <button class="nav-drop-btn active" type="button" aria-expanded="false" aria-controls="homeMenu" aria-current="page">Home <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></button>
+          <div class="nav-drop-menu" id="homeMenu">
+            <a href="index.html">Home 1</a>
+            <a href="home-2.html" class="active" aria-current="page">Home 2</a>
+          </div>
+        </div>
+        <a href="about.html">Our Story</a>
+        <div class="nav-drop" data-drop>
+          <button class="nav-drop-btn " type="button" aria-expanded="false" aria-controls="productsMenu">Products <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></button>
+          <div class="nav-drop-menu" id="productsMenu">
+            <a href="products.html#top">All Products</a>
+            <a href="products.html#men">Men</a>
+            <a href="products.html#women">Women</a>
+            <a href="products.html#kids">Kids</a>
+          </div>
+        </div>
+        <a href="minimum-catalog.html">Catalog</a>
+        <a href="minimum-order.html">Orders</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="header-toggle" id="themeToggle" type="button" aria-label="Toggle dark mode" title="Dark mode">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+        <button class="header-toggle dir-toggle" id="dirToggle" type="button" aria-label="Switch to right-to-left layout" title="Switch layout direction">
+          <span class="dir-label">RTL</span>
+        </button>
+        <a href="#enquiry" class="btn btn-dark header-cta">Request Quote</a>
+        <button class="icon-btn menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="home2">
+
+    <!-- 1. HERO: a window opens to full bleed as you scroll, with a spinning seal and split-letter headline -->
+    <section class="hero h2-hero" id="h2Hero" aria-labelledby="h2HeroTitle">
+      <div class="container h2-hero-grid">
+        <div class="h2-hero-copy">
+          <p class="eyebrow" data-aos="fade-up">Home 2 · Season 2026 edit</p>
+          <h1 class="h2-hero-title" id="h2HeroTitle" data-split>Wholesale that <em>moves</em> like fashion.</h1>
+          <p class="hero-text" data-aos="fade-up" data-aos-delay="200">Tailoring, knitwear and kids essentials at trade prices. Transparent minimums, live pricing and dispatch in seven working days.</p>
+          <div class="hero-actions" data-aos="fade-up" data-aos-delay="300">
+            <a href="products.html" class="btn btn-dark" data-magnetic>Shop the range</a>
+            <a href="minimum-order.html" class="btn btn-outline-dark" data-magnetic>See minimums</a>
+          </div>
+          <ul class="h2-chips" data-aos="fade-up" data-aos-delay="400">
+            <li><i class="fa-solid fa-layer-group" aria-hidden="true"></i> <strong>240+</strong> styles</li>
+            <li><i class="fa-solid fa-boxes-stacked" aria-hidden="true"></i> <strong>MOQ 12</strong> per style</li>
+            <li><i class="fa-solid fa-truck-fast" aria-hidden="true"></i> <strong>7 days</strong> dispatch</li>
+          </ul>
+        </div>
+
+        <div class="h2-hero-visual" data-aos="fade-left" data-aos-delay="150">
+          <figure class="h2-frame" id="h2Frame">
+            <img data-zoom src="../assets/images/puffer-ivory.webp" alt="Ivory puffer jacket">
+            <figcaption class="h2-frame-cap"><span>Featured</span>Ivory Puffer · $149 <small>trade price</small></figcaption>
+          </figure>
+          <div class="h2-badge" data-parallax data-speed="6" aria-hidden="true">
+            <svg viewBox="0 0 150 150">
+              <defs><path id="h2SealPath" d="M75,75 m-58,0 a58,58 0 1,1 116,0 a58,58 0 1,1 -116,0"/></defs>
+              <text><textPath href="#h2SealPath" textLength="350" lengthAdjust="spacing">NEW SEASON · TRADE PRICES · WHOLESALE · </textPath></text>
+            </svg>
+            <span class="h2-badge-icon"><i class="fa-solid fa-arrow-down"></i></span>
+          </div>
+          <div class="h2-float-card" data-parallax data-speed="12">
+            <img src="../assets/images/puffer-black.webp" alt="Glossy black puffer jacket">
+            <div><small>New this week</small><strong>Glossy Black</strong><small>$159 · MOQ 12</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 1b. THE CLOTHES LINE: ranges pegged to a sagging rope; the line drifts as you scroll and each card swings like a pendulum -->
+    <section class="h2-line-sec" id="h2Line" aria-label="The clothes line">
+      <div class="h2-line-pin">
+        <div class="container h2-line-head">
+          <span class="h2-pill" data-aos="fade-up">Season edit · this week</span>
+          <h2 class="h2-title" data-split>Six ranges, <em>pegged in a row.</em></h2>
+          <p class="h2-sub h2-line-sub" data-aos="fade-up" data-aos-delay="120">Every card is a pendulum. Scroll the line and the pieces swing, then settle as you stop.</p>
+        </div>
+        <div class="h2-line" id="h2LineStage">
+          <div class="h2-line-track" id="h2LineTrack">
+            <svg class="h2-rope" id="h2Rope" aria-hidden="true" focusable="false"><path d=""/></svg>
+            <article class="h2-peg">
+              <span class="h2-clip" aria-hidden="true"></span>
+              <div class="h2-peg-card">
+                <div class="h2-peg-img"><img src="../assets/images/pexels-cottonbro-9834926.webp" alt="Woman in an orange tailored suit walking outdoors" loading="lazy"></div>
+                <div class="h2-peg-body"><span class="h2-pill">Men · Tailoring</span><h3>Tailored Blazer</h3><p>Structured two-button blazer, lined. MOQ 6.</p></div>
+              </div>
+            </article>
+            <article class="h2-peg">
+              <span class="h2-clip" aria-hidden="true"></span>
+              <div class="h2-peg-card">
+                <div class="h2-peg-img"><img src="../assets/images/puffer-black.webp" alt="Glossy black puffer jacket" loading="lazy"></div>
+                <div class="h2-peg-body"><span class="h2-pill">Men · Outerwear</span><h3>Packable Shell</h3><p>Water-resistant shell with a packable hood.</p></div>
+              </div>
+            </article>
+            <article class="h2-peg">
+              <span class="h2-clip" aria-hidden="true"></span>
+              <div class="h2-peg-card">
+                <div class="h2-peg-img"><img src="../assets/images/pexels-arina-krasnikova-5424922.webp" alt="Woman choosing a garment in a boutique" loading="lazy"></div>
+                <div class="h2-peg-body"><span class="h2-pill">Women · Dresses</span><h3>Satin Slip Dress</h3><p>Bias-cut, adjustable straps, true to size.</p></div>
+              </div>
+            </article>
+            <article class="h2-peg">
+              <span class="h2-clip" aria-hidden="true"></span>
+              <div class="h2-peg-card">
+                <div class="h2-peg-img"><img src="../assets/images/pexels-rachel-claire-5864245.webp" alt="A rail of shirts in a boutique" loading="lazy"></div>
+                <div class="h2-peg-body"><span class="h2-pill">Women · Layers</span><h3>Layered Knit</h3><p>Open-knit layer for transitional weather.</p></div>
+              </div>
+            </article>
+            <article class="h2-peg">
+              <span class="h2-clip" aria-hidden="true"></span>
+              <div class="h2-peg-card">
+                <div class="h2-peg-img"><img src="../assets/images/pexels-cottonbro-7969812.webp" alt="Four friends in colourful outfits in a studio" loading="lazy"></div>
+                <div class="h2-peg-body"><span class="h2-pill">Kids · Essentials</span><h3>Everyday Kids Tee</h3><p>Soft cotton, sized from toddler to age 12.</p></div>
+              </div>
+            </article>
+            <article class="h2-peg">
+              <span class="h2-clip" aria-hidden="true"></span>
+              <div class="h2-peg-card">
+                <div class="h2-peg-img"><img src="../assets/images/pexels-shvetsa-5325696.webp" alt="Group of young people in denim outfits" loading="lazy"></div>
+                <div class="h2-peg-body"><span class="h2-pill">Men · Denim</span><h3>Denim Work Shirt</h3><p>Mid-weight denim, double-stitched seams.</p></div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. MARQUEE: one ribbon running across the page -->
+
+    <!-- 3. RANGE INDEX: hover a range and its photograph follows the cursor -->
+    <section class="section h2-index-sec">
+      <div class="container">
+        <div class="h2-head">
+          <div>
+            <p class="eyebrow" data-aos="fade-up">Six ranges</p>
+            <h2 class="h2-title" data-split>One rhythm, <em>six ways to stock.</em></h2>
+          </div>
+          <p class="h2-sub" data-aos="fade-up" data-aos-delay="150">Hover a range to preview it. Every range is graded on one pattern, so sizing carries across styles.</p>
+        </div>
+
+        <div class="h2-index" id="h2Index">
+          <a class="h2-idx-row" href="products.html#men" data-img="../assets/images/pexels-cottonbro-9834926.webp" data-alt="Woman in an orange tailored suit" data-aos="fade-up">
+            <span class="h2-idx-no">01</span>
+            <span class="h2-idx-name">Tailoring</span>
+            <span class="h2-idx-meta">Men · blazers, trousers, shells</span>
+            <img class="h2-idx-thumb" src="../assets/images/pexels-cottonbro-9834926.webp" alt="">
+            <span class="h2-idx-arrow" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></span>
+          </a>
+          <a class="h2-idx-row" href="products.html#men" data-img="../assets/images/puffer-black.webp" data-alt="Glossy black puffer jacket" data-aos="fade-up">
+            <span class="h2-idx-no">02</span>
+            <span class="h2-idx-name">Outerwear</span>
+            <span class="h2-idx-meta">Men · shells, puffers, packable hoods</span>
+            <img class="h2-idx-thumb" src="../assets/images/puffer-black.webp" alt="">
+            <span class="h2-idx-arrow" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></span>
+          </a>
+          <a class="h2-idx-row" href="products.html#men" data-img="../assets/images/pexels-shvetsa-5325696.webp" data-alt="Group of young people in denim outfits" data-aos="fade-up">
+            <span class="h2-idx-no">03</span>
+            <span class="h2-idx-name">Denim</span>
+            <span class="h2-idx-meta">Men and kids · work shirts, jackets</span>
+            <img class="h2-idx-thumb" src="../assets/images/pexels-shvetsa-5325696.webp" alt="">
+            <span class="h2-idx-arrow" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></span>
+          </a>
+          <a class="h2-idx-row" href="products.html#women" data-img="../assets/images/pexels-shkrabaanthony-7081104.webp" data-alt="Group wearing knitwear" data-aos="fade-up">
+            <span class="h2-idx-no">04</span>
+            <span class="h2-idx-name">Knitwear</span>
+            <span class="h2-idx-meta">Women and kids · tanks, layered knits</span>
+            <img class="h2-idx-thumb" src="../assets/images/pexels-shkrabaanthony-7081104.webp" alt="">
+            <span class="h2-idx-arrow" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></span>
+          </a>
+          <a class="h2-idx-row" href="products.html#women" data-img="../assets/images/pexels-arina-krasnikova-5424922.webp" data-alt="Woman choosing a garment in a boutique" data-aos="fade-up">
+            <span class="h2-idx-no">05</span>
+            <span class="h2-idx-name">Dresses</span>
+            <span class="h2-idx-meta">Women · slip dresses, wide-leg trousers</span>
+            <img class="h2-idx-thumb" src="../assets/images/pexels-arina-krasnikova-5424922.webp" alt="">
+            <span class="h2-idx-arrow" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></span>
+          </a>
+          <a class="h2-idx-row" href="products.html#kids" data-img="../assets/images/pexels-cottonbro-7969812.webp" data-alt="Four friends in colourful outfits in a studio" data-aos="fade-up">
+            <span class="h2-idx-no">06</span>
+            <span class="h2-idx-name">Kids</span>
+            <span class="h2-idx-meta">Kids · tees, knit sets, denim jackets</span>
+            <img class="h2-idx-thumb" src="../assets/images/pexels-cottonbro-7969812.webp" alt="">
+            <span class="h2-idx-arrow" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></span>
+          </a>
+          <figure class="h2-float" id="h2Float" aria-hidden="true"><span class="h2-float-frame"><img id="h2FloatImg" src="../assets/images/pexels-cottonbro-9834926.webp" alt=""></span></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. BENTO: tilting tiles, a one-tap reorder, and counters that roll up -->
+    <section class="section h2-bento-sec">
+      <div class="container">
+        <div class="h2-head">
+          <div>
+            <p class="eyebrow" data-aos="fade-up">Built for repeat orders</p>
+            <h2 class="h2-title" data-split>Numbers that <em>keep trade moving.</em></h2>
+          </div>
+        </div>
+        <div class="h2-bento">
+          <article class="h2-tile h2-tile-big" data-tilt data-aos="zoom-in">
+            <img data-zoom src="../assets/images/pexels-arina-krasnikova-5418887.webp" alt="Two women choosing clothes in a boutique">
+            <div class="h2-tile-body">
+              <p class="h2-tag">Reorder</p>
+              <h3>Core Crew Tee</h3>
+              <p>Your last order, one tap away.</p>
+              <button class="h2-reorder" id="h2Reorder" type="button" data-magnetic><i class="fa-solid fa-rotate" aria-hidden="true"></i> <span>Reorder in one click</span></button>
+            </div>
+          </article>
+          <article class="h2-tile h2-tile-stat" data-tilt data-aos="zoom-in" data-aos-delay="120">
+            <p class="h2-stat"><span data-count="1480">0</span><small>+</small></p>
+            <p>Trade accounts served across the year</p>
+          </article>
+          <article class="h2-tile h2-tile-stat" data-tilt data-aos="zoom-in" data-aos-delay="200">
+            <p class="h2-stat"><span data-count="98">0</span><small>%</small></p>
+            <p>Orders dispatched on the promised day</p>
+          </article>
+          <article class="h2-tile h2-tile-img" data-tilt data-aos="zoom-in" data-aos-delay="80">
+            <img data-zoom src="../assets/images/puffer-navy.webp" alt="Navy glossy puffer jacket">
+            <div class="h2-tile-body"><h3>Colourways ready</h3><p>Four colourways, one fit.</p></div>
+          </article>
+          <article class="h2-tile h2-tile-team" data-tilt data-aos="zoom-in" data-aos-delay="240">
+            <div class="h2-avatars" aria-hidden="true">
+              <img src="../assets/images/avatars/avatar-amara.webp" alt="">
+              <img src="../assets/images/avatars/avatar-priya.webp" alt="">
+              <img src="../assets/images/avatars/avatar-daniel.webp" alt="">
+              <img src="../assets/images/avatars/avatar-meera.webp" alt="">
+            </div>
+            <div>
+              <h3>Your trade team</h3>
+              <p>A named buyer for every account.</p>
+              <a href="contact.html" class="h2-link">Meet the team <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. THREAD: a single line is drawn through four nodes as you scroll -->
+    <section class="section h2-thread-sec">
+      <div class="container">
+        <div class="h2-head">
+          <div>
+            <p class="eyebrow" data-aos="fade-up">How trade works</p>
+            <h2 class="h2-title" data-split>From sketch to shelf, <em>in four strands.</em></h2>
+          </div>
+        </div>
+        <div class="h2-thread" id="h2Thread">
+          <div class="h2-thread-wrap" aria-hidden="true">
+            <svg viewBox="0 0 1000 120" preserveAspectRatio="none" focusable="false">
+              <path id="h2ThreadPath" d="M0 60 C 120 0, 220 120, 333 60 S 540 0, 667 60 S 860 120, 1000 60"/>
+            </svg>
+            <span class="h2-node"><b>1</b></span>
+            <span class="h2-node"><b>2</b></span>
+            <span class="h2-node"><b>3</b></span>
+            <span class="h2-node"><b>4</b></span>
+          </div>
+          <ol class="h2-steps">
+            <li class="h2-step" data-aos="fade-up"><h3>Design brief</h3><p>Share the range, fabric and target price. We reply with a costed spec.</p></li>
+            <li class="h2-step" data-aos="fade-up" data-aos-delay="120"><h3>Sample &amp; fit</h3><p>Approve a pre-production sample before any bulk cutting starts.</p></li>
+            <li class="h2-step" data-aos="fade-up" data-aos-delay="240"><h3>Bulk production</h3><p>Cut, sew and quality-check in batches, tracked style by style.</p></li>
+            <li class="h2-step" data-aos="fade-up" data-aos-delay="360"><h3>Dispatch</h3><p>Packed by style and size, shipped in seven working days.</p></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. QUANTITY DIAL: drag to see the unit price, savings and total move -->
+    <section class="section h2-dial-sec" id="h2Dial">
+      <div class="container h2-dial">
+        <div>
+          <p class="eyebrow" data-aos="fade-up">Live trade pricing</p>
+          <h2 class="h2-title" data-split>The more you order, <em>the less each piece costs.</em></h2>
+          <p class="h2-sub" data-aos="fade-up" data-aos-delay="120">Drag the dial. The unit price, savings and order total update as you go.</p>
+          <ol class="h2-tiers">
+            <li class="h2-tier" data-tier="0"><span>12 – 49 pieces</span><b>$6.80</b></li>
+            <li class="h2-tier is-on" data-tier="1"><span>50 – 199 pieces</span><b>$6.20</b></li>
+            <li class="h2-tier" data-tier="2"><span>200 – 499 pieces</span><b>$5.60</b></li>
+            <li class="h2-tier" data-tier="3"><span>500+ pieces</span><b>$5.00</b></li>
+          </ol>
+        </div>
+        <div class="h2-dial-card" data-aos="fade-left">
+          <div class="h2-dial-top">
+            <img src="../assets/images/pexels-shkrabaanthony-7081122.webp" alt="Group wearing colourful knitwear">
+            <div>
+              <p class="h2-kicker">Core Crew Tee · TL-120</p>
+              <p class="h2-unit"><span id="h2Unit">$6.20</span> <small>/ unit</small></p>
+            </div>
+          </div>
+          <label class="h2-label" for="h2Qty">Quantity <output id="h2QtyOut" for="h2Qty">120 pieces</output></label>
+          <input type="range" id="h2Qty" class="pf-range h2-range" min="12" max="500" step="1" value="120" aria-valuetext="120 pieces">
+          <div class="h2-dial-stats">
+            <div><span>Order total</span><strong id="h2Total">$744</strong></div>
+            <div><span>You save</span><strong id="h2Save">$72</strong></div>
+          </div>
+          <div class="h2-save-track" aria-hidden="true"><span id="h2SaveBar"></span></div>
+          <a href="minimum-order.html#quote" class="btn btn-dark" data-magnetic>Request this quantity</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. NUMBERS BAND: four rings fill to their share as the band enters -->
+    <section class="h2-band-sec" aria-label="Trade numbers">
+      <div class="container">
+        <div class="h2-stats">
+          <div class="h2-stat-card" data-aos="fade-up">
+            <div class="h2-ring">
+              <svg viewBox="0 0 100 100" aria-hidden="true"><circle class="h2-ring-track" cx="50" cy="50" r="44"/><circle class="h2-ring-fg" cx="50" cy="50" r="44" data-p="0.82"/></svg>
+              <p class="h2-big"><span data-count="1480">0</span></p>
+            </div>
+            <p class="h2-stat-label">Trade accounts</p>
+          </div>
+          <div class="h2-stat-card" data-aos="fade-up" data-aos-delay="120">
+            <div class="h2-ring">
+              <svg viewBox="0 0 100 100" aria-hidden="true"><circle class="h2-ring-track" cx="50" cy="50" r="44"/><circle class="h2-ring-fg" cx="50" cy="50" r="44" data-p="0.66"/></svg>
+              <p class="h2-big"><span data-count="240">0</span><small>+</small></p>
+            </div>
+            <p class="h2-stat-label">Live styles</p>
+          </div>
+          <div class="h2-stat-card" data-aos="fade-up" data-aos-delay="240">
+            <div class="h2-ring">
+              <svg viewBox="0 0 100 100" aria-hidden="true"><circle class="h2-ring-track" cx="50" cy="50" r="44"/><circle class="h2-ring-fg" cx="50" cy="50" r="44" data-p="0.9"/></svg>
+              <p class="h2-big"><span data-count="98">0</span><small>%</small></p>
+            </div>
+            <p class="h2-stat-label">On-time dispatch</p>
+          </div>
+          <div class="h2-stat-card" data-aos="fade-up" data-aos-delay="360">
+            <div class="h2-ring">
+              <svg viewBox="0 0 100 100" aria-hidden="true"><circle class="h2-ring-track" cx="50" cy="50" r="44"/><circle class="h2-ring-fg" cx="50" cy="50" r="44" data-p="0.5"/></svg>
+              <p class="h2-big"><span data-count="7">0</span></p>
+            </div>
+            <p class="h2-stat-label">Days to dispatch</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. SCENES: a pinned reel where each photograph wipes in as you scroll -->
+    <section class="h2-reel" id="h2Reel" aria-label="Season scenes">
+      <div class="h2-reel-stick">
+        <div class="h2-scene">
+          <img src="../assets/images/scenes/scene-01-street.webp" alt="Five friends in colourful streetwear walking down a brick alley">
+          <div class="h2-cap">
+            <p class="eyebrow">Scene 01 · Kids</p>
+            <h2>Bright, <em>easy</em> everyday.</h2>
+            <p>Soft cotton and knit sets, sized from toddler to age 12.</p>
+          </div>
+        </div>
+        <div class="h2-scene">
+          <img src="../assets/images/scenes/scene-02-studio.webp" alt="Four friends posing in streetwear against a white wall">
+          <div class="h2-cap">
+            <p class="eyebrow">Scene 02 · Women</p>
+            <h2>Easy shapes, <em>repeat sellers.</em></h2>
+            <p>Ribbed tanks, satin dresses and wide-leg trousers cut for steady sell-through.</p>
+          </div>
+        </div>
+        <div class="h2-scene">
+          <img src="../assets/images/scenes/scene-03-seated.webp" alt="Five friends sitting on a white floor in denim and knitwear">
+          <div class="h2-cap">
+            <p class="eyebrow">Scene 03 · Men</p>
+            <h2>Tailoring that <em>keeps its shape.</em></h2>
+            <p>Blazers and outerwear built to hold their line through a long season.</p>
+          </div>
+        </div>
+        <p class="h2-reel-count" aria-hidden="true">01 / 03</p>
+      </div>
+    </section>
+
+    <!-- 9. VOICES: three columns of trade voices drifting at different speeds -->
+    <section class="section h2-voices-sec">
+      <div class="container">
+        <div class="h2-head h2-head-centre">
+          <p class="eyebrow" data-aos="fade-up">Trade voices</p>
+          <h2 class="h2-title" data-split>Buyers who <em>come back.</em></h2>
+        </div>
+        <div class="h2-voices">
+          <div class="h2-voice-col" data-parallax data-speed="6">
+            <figure class="h2-voice" data-aos="fade-up"><blockquote>Minimums are on the page before I ask. That alone saved me two calls a week.</blockquote><figcaption><img src="../assets/images/avatars/avatar-amara.webp" alt="Portrait of Amara Osei"><div><strong>Amara Osei</strong><span>Buying Lead</span></div></figcaption></figure>
+            <figure class="h2-voice" data-aos="fade-up" data-aos-delay="120"><blockquote>Spec sheets came with every sample. Fit approval took one afternoon, not a week.</blockquote><figcaption><img src="../assets/images/avatars/avatar-priya.webp" alt="Portrait of Priya Shah"><div><strong>Priya Shah</strong><span>Quality</span></div></figcaption></figure>
+          </div>
+          <div class="h2-voice-col" data-parallax data-speed="-8">
+            <figure class="h2-voice" data-aos="fade-up" data-aos-delay="60"><blockquote>Our kids range sells through every season now. Reorders land exactly on time.</blockquote><figcaption><img src="../assets/images/avatars/avatar-meera.webp" alt="Portrait of Meera Iyer"><div><strong>Meera Iyer</strong><span>Owner</span></div></figcaption></figure>
+            <figure class="h2-voice" data-aos="fade-up" data-aos-delay="180"><blockquote>The price dial helped us plan our next drop in ten minutes.</blockquote><figcaption><img src="../assets/images/avatars/avatar-daniel.webp" alt="Portrait of Daniel Reyes"><div><strong>Daniel Reyes</strong><span>Merchandising</span></div></figcaption></figure>
+          </div>
+          <div class="h2-voice-col" data-parallax data-speed="5">
+            <figure class="h2-voice" data-aos="fade-up" data-aos-delay="120"><blockquote>Dispatch tracking is clear and honest. I know where every carton is.</blockquote><figcaption><img src="../assets/images/avatars/avatar-jonah.webp" alt="Portrait of Jonah Pike"><div><strong>Jonah Pike</strong><span>Logistics</span></div></figcaption></figure>
+            <figure class="h2-voice" data-aos="fade-up" data-aos-delay="240"><blockquote>A named buyer answers the same day. That is what makes us stay.</blockquote><figcaption><img src="../assets/images/avatars/avatar-amara.webp" alt="Portrait of Amara Osei"><div><strong>Amara Osei</strong><span>Buying Lead</span></div></figcaption></figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. CLOSING: an aurora backdrop and a trade-account form with custom validation -->
+    <section class="h2-close-sec" id="h2Close">
+      <div class="h2-aurora" aria-hidden="true"></div>
+      <div class="container h2-close">
+        <div>
+          <p class="eyebrow h2-light" data-aos="fade-up">Open a trade account</p>
+          <h2 class="h2-close-title" data-split>Let's build your <em>next drop.</em></h2>
+          <p class="h2-close-sub" data-aos="fade-up" data-aos-delay="150">Tell us what you plan to stock. A trade lead replies within one business day.</p>
+        </div>
+        <form class="h2-form" id="h2Form" novalidate data-aos="fade-up" data-aos-delay="200">
+          <div class="h2-field">
+            <input type="text" id="h2Name" name="name" placeholder=" " autocomplete="name">
+            <label for="h2Name">Full name</label>
+            <p class="h2-err" data-error-for="h2Name"></p>
+          </div>
+          <div class="h2-field">
+            <input type="text" id="h2Company" name="company" placeholder=" " autocomplete="organization">
+            <label for="h2Company">Business name</label>
+            <p class="h2-err" data-error-for="h2Company"></p>
+          </div>
+          <div class="h2-field">
+            <input type="text" id="h2Email" name="email" placeholder=" " inputmode="email" autocomplete="email">
+            <label for="h2Email">Work email</label>
+            <p class="h2-err" data-error-for="h2Email"></p>
+          </div>
+          <div class="h2-field">
+            <select id="h2Range" name="range">
+              <option value="">Choose a range</option>
+              <option>Men</option>
+              <option>Women</option>
+              <option>Kids</option>
+              <option>Mixed range</option>
+            </select>
+            <label for="h2Range">Main range</label>
+            <p class="h2-err" data-error-for="h2Range"></p>
+          </div>
+          <div class="h2-field h2-field-full">
+            <input type="text" id="h2Pieces" name="pieces" placeholder=" " inputmode="numeric">
+            <label for="h2Pieces">Estimated pieces (minimum 12)</label>
+            <p class="h2-err" data-error-for="h2Pieces"></p>
+          </div>
+          <button class="btn btn-light h2-submit" type="submit" data-magnetic>Request trade access <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
+          <p class="h2-status" id="h2Status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer (matches header logo) -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand" data-aos="fade-up" data-aos-delay="0">
+        <a href="index.html" class="logo" aria-label="Threadline Wholesale home">
+          <span class="logo-icon"><i class="fa-solid fa-shirt"></i></span>
+          <span class="logo-text">THREADLINE<small>WHOLESALE</small></span>
+        </a>
+        <p>Trade-focused garment supply for men, women and kids. Quality you can reorder with confidence.</p>
+        <div class="socials">
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+        </div>
+      </div>
+      <div class="footer-col" data-aos="fade-up" data-aos-delay="80">
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="index.html#categories">Men</a></li>
+          <li><a href="index.html#categories">Women</a></li>
+          <li><a href="index.html#categories">Kids</a></li>
+          <li><a href="index.html#catalog">Catalog</a></li>
+        </ul>
+      </div>
+      <div class="footer-col" data-aos="fade-up" data-aos-delay="160">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="index.html#team">Meet the Team</a></li>
+          <li><a href="#">Shipping</a></li>
+          <li><a href="#">Returns Policy</a></li>
+        </ul>
+      </div>
+      <div class="footer-col footer-contact" data-aos="fade-up" data-aos-delay="240">
+        <h4>Contact Us</h4>
+        <ul class="footer-contact-list">
+          <li><i class="fa-solid fa-phone" aria-hidden="true"></i><a href="tel:+919876543210">+91 98765 43210</a></li>
+          <li><i class="fa-solid fa-envelope" aria-hidden="true"></i><a href="mailto:trade@threadline.example">trade@threadline.example</a></li>
+          <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>Your street address, Chennai, Tamil Nadu</span></li>
+        </ul>
+      </div>
+      <div class="footer-cta" data-aos="fade-up" data-aos-delay="320">
+        <p class="footer-eyebrow">Let's build your range</p>
+        <p class="footer-headline">Stock your racks with confidence.</p>
+        <a href="contact.html" class="footer-cta-btn">Request samples <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>&copy; 2026 Threadline Wholesale. All rights reserved.</span>
+      <span class="footer-legal"><a href="#">Privacy</a> <a href="#">Terms</a></span>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- Scripts: GSAP, ScrollTrigger, AOS, Lenis (in this order), then main.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

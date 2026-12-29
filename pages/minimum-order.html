@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+  <link rel="icon" type="image/png" href="../assets/images/favicon.png">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minimum Order &amp; Pricing | Threadline Wholesale</title>
+  <meta name="description" content="Minimum orders, price breaks and dispatch rules for Threadline Wholesale trade customers. Build a sample order and see the total before you commit.">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome (icons only) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- AOS 2.3.4 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+
+  <!-- Project styles -->
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/dark-mode.css">
+  <link rel="stylesheet" href="../assets/css/rtl.css">
+</head>
+<body>
+
+  <!-- Premium page loader: a brand mark draws in, then two curtain panels part to reveal the page -->
+  <div class="page-loader" id="pageLoader" aria-hidden="true">
+    <div class="pl-panel pl-top"></div>
+    <div class="pl-panel pl-bottom"></div>
+    <div class="pl-center">
+      <div class="pl-mark">
+        <svg class="pl-ring" viewBox="0 0 120 120" aria-hidden="true" focusable="false"><circle cx="60" cy="60" r="56"/></svg>
+        <span class="pl-icon"><i class="fa-solid fa-shirt"></i></span>
+      </div>
+      <p class="pl-word">Threadline</p>
+      <p class="pl-sub">Wholesale</p>
+    </div>
+    <div class="pl-foot">
+      <div class="pl-track"><span class="pl-bar" id="plBar"></span></div>
+      <p class="pl-count"><span id="cutPercent">0</span>%</p>
+    </div>
+  </div>
+
+  <!-- Reading progress bar -->
+  <div class="progress-bar" aria-hidden="true"></div>
+
+  <!-- Announcement bar -->
+  <div class="top-bar">
+    <span>FREE SHIPPING ON BULK ORDERS OVER $1,500</span>
+    <span class="top-bar-sep">|</span>
+    <span>MOQ FROM 12 PIECES PER STYLE</span>
+  </div>
+
+  <!-- Header (sticky) -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="index.html" class="logo" aria-label="Threadline Wholesale home">
+        <span class="logo-icon"><i class="fa-solid fa-shirt"></i></span>
+        <span class="logo-text">THREADLINE<small>WHOLESALE</small></span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+        <div class="nav-drop" data-drop>
+          <button class="nav-drop-btn " type="button" aria-expanded="false" aria-controls="homeMenu">Home <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></button>
+          <div class="nav-drop-menu" id="homeMenu">
+            <a href="index.html">Home 1</a>
+            <a href="home-2.html">Home 2</a>
+          </div>
+        </div>
+        <a href="about.html">Our Story</a>
+        <div class="nav-drop" data-drop>
+          <button class="nav-drop-btn " type="button" aria-expanded="false" aria-controls="productsMenu">Products <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></button>
+          <div class="nav-drop-menu" id="productsMenu">
+            <a href="products.html#top">All Products</a>
+            <a href="products.html#men">Men</a>
+            <a href="products.html#women">Women</a>
+            <a href="products.html#kids">Kids</a>
+          </div>
+        </div>
+        <a href="minimum-catalog.html">Catalog</a>
+        <a href="minimum-order.html" class="active" aria-current="page">Orders</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="header-toggle" id="themeToggle" type="button" aria-label="Toggle dark mode" title="Dark mode">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+        <button class="header-toggle dir-toggle" id="dirToggle" type="button" aria-label="Switch to right-to-left layout" title="Switch layout direction">
+          <span class="dir-label">RTL</span>
+        </button>
+        <a href="contact.html#enquiry-form" class="btn btn-dark header-cta">Request Quote</a>
+        <button class="icon-btn menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+<main id="moPage" class="mo-page">
+
+    <!-- 1. HERO: a live tier stack that reshuffles through the price breaks -->
+    <section class="hero mo-hero" id="top">
+      <div class="container mo-hero-grid">
+        <div class="mo-hero-copy">
+          <p class="mo-kicker" data-aos="fade-up"><i class="fa-solid fa-tags" aria-hidden="true"></i> Minimum order &amp; pricing</p>
+          <h1 class="mo-hero-title" data-split>Know your numbers <em>before you order.</em></h1>
+          <p class="hero-text" data-aos="fade-up" data-aos-delay="200">Minimums, unit prices and dispatch rules, published in full. Build a sample order below and see the total before you commit.</p>
+          <div class="hero-actions" data-aos="fade-up" data-aos-delay="300">
+            <a href="#calculator" class="btn btn-dark" data-magnetic>Build an Order</a>
+            <a href="#pricing" class="btn btn-outline-dark" data-magnetic>See the Price Breaks</a>
+          </div>
+          <ul class="mo-hero-facts" data-aos="fade-up" data-aos-delay="400">
+            <li><i class="fa-solid fa-boxes-stacked" aria-hidden="true"></i><strong>12</strong><span>pieces per style</span></li>
+            <li><i class="fa-solid fa-layer-group" aria-hidden="true"></i><strong>3</strong><span>price breaks</span></li>
+            <li><i class="fa-solid fa-truck-fast" aria-hidden="true"></i><strong>7 days</strong><span>dispatch</span></li>
+          </ul>
+        </div>
+        <figure class="mo-hero-photo" data-aos="fade-left" data-aos-delay="100">
+          <img src="../assets/images/pexels-cottonbro-6069766.webp" alt="Three people in fur, bomber and leather jackets against beige curtains" loading="eager">
+        </figure>
+        <div class="mo-hero-base">
+          <div class="mo-tiers" aria-label="Price break cards" data-aos="fade-up" data-aos-delay="150">
+            <article class="mo-tier" data-tier="0"><span class="mo-tier-tag">Standard</span><p class="mo-tier-qty">12 – 47 pcs</p><p class="mo-tier-price">$9.40 <span>/ pc</span></p></article>
+            <article class="mo-tier" data-tier="1"><span class="mo-tier-tag">Volume</span><p class="mo-tier-qty">48 – 143 pcs</p><p class="mo-tier-price">$8.60 <span>/ pc</span></p></article>
+            <article class="mo-tier" data-tier="2"><span class="mo-tier-tag">Bulk</span><p class="mo-tier-qty">144+ pcs</p><p class="mo-tier-price">$7.90 <span>/ pc</span></p></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. MINIMUMS: a photograph and four rubber stamps that press in -->
+    <section class="section mo-stamps-sec">
+      <div class="container mo-stamps">
+        <figure class="mo-stamps-photo" data-aos="fade-right">
+          <img src="../assets/images/pexels-cottonbro-5319503.webp" alt="Outerwear and knitwear on a rail" loading="lazy">
+        </figure>
+        <div class="mo-stamps-copy">
+          <p class="eyebrow" data-aos="fade-up">Minimums by category</p>
+          <h2 class="mo-title" data-split>Four stamps, <em>four minimums.</em></h2>
+          <div class="mo-stamp-grid">
+            <div class="mo-stamp" data-stamp><svg viewBox="0 0 200 200" aria-hidden="true"><defs><path id="sp1" d="M100,100 m-70,0 a70,70 0 1,1 140,0 a70,70 0 1,1 -140,0"/></defs><circle cx="100" cy="100" r="96"/><circle cx="100" cy="100" r="60"/><text><textPath href="#sp1">MEN · BLAZERS · MIN 6 · </textPath></text></svg><strong>6</strong></div>
+            <div class="mo-stamp" data-stamp><svg viewBox="0 0 200 200" aria-hidden="true"><defs><path id="sp2" d="M100,100 m-70,0 a70,70 0 1,1 140,0 a70,70 0 1,1 -140,0"/></defs><circle cx="100" cy="100" r="96"/><circle cx="100" cy="100" r="60"/><text><textPath href="#sp2">WOMEN · ALL STYLES · MIN 12 · </textPath></text></svg><strong>12</strong></div>
+            <div class="mo-stamp" data-stamp><svg viewBox="0 0 200 200" aria-hidden="true"><defs><path id="sp3" d="M100,100 m-70,0 a70,70 0 1,1 140,0 a70,70 0 1,1 -140,0"/></defs><circle cx="100" cy="100" r="96"/><circle cx="100" cy="100" r="60"/><text><textPath href="#sp3">KIDS · AGES 1–12 · MIN 12 · </textPath></text></svg><strong>12</strong></div>
+            <div class="mo-stamp" data-stamp><svg viewBox="0 0 200 200" aria-hidden="true"><defs><path id="sp4" d="M100,100 m-70,0 a70,70 0 1,1 140,0 a70,70 0 1,1 -140,0"/></defs><circle cx="100" cy="100" r="96"/><circle cx="100" cy="100" r="60"/><text><textPath href="#sp4">PACKS · PER CARTON · MIN 24 · </textPath></text></svg><strong>24</strong></div>
+          </div>
+          <p class="mo-note" data-aos="fade-up">Figures are pieces per style. Mixed sizes count toward the same minimum.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. PRICE BREAKS: a staircase chart, each step drops as the quantity climbs -->
+    <section class="section mo-stairs-sec" id="pricing">
+      <div class="container">
+        <header class="mo-stairs-head">
+          <p class="eyebrow" data-aos="fade-up">Price breaks</p>
+          <h2 class="mo-title" data-split>The more you buy, <em>the less each piece costs.</em></h2>
+          <p class="mo-sub" data-aos="fade-up" data-aos-delay="120">Unit price for a standard women's style. Each step applies to every piece in that band.</p>
+        </header>
+        <div class="mo-stairs" aria-hidden="false">
+          <svg viewBox="0 0 960 360" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Bar chart of unit price by quantity band: 12 to 47 pieces at 9.40 dollars, 48 to 143 at 8.60, 144 to 299 at 7.90, 300 and over at 7.20">
+            <line class="mo-axis" x1="60" y1="310" x2="920" y2="310"/>
+            <g class="mo-step" data-step><rect x="80" y="110" width="160" height="200" rx="10"/><text x="160" y="92">$9.40</text><text class="mo-band" x="160" y="336">12–47</text></g>
+            <g class="mo-step" data-step><rect x="280" y="150" width="160" height="160" rx="10"/><text x="360" y="132">$8.60</text><text class="mo-band" x="360" y="336">48–143</text></g>
+            <g class="mo-step" data-step><rect x="480" y="190" width="160" height="120" rx="10"/><text x="560" y="172">$7.90</text><text class="mo-band" x="560" y="336">144–299</text></g>
+            <g class="mo-step is-gold" data-step><rect x="680" y="230" width="160" height="80" rx="10"/><text x="760" y="212">$7.20</text><text class="mo-band" x="760" y="336">300+</text></g>
+            <path class="mo-connector" d="M240,110 H280 M440,150 H480 M640,190 H680"/>
+          </svg>
+        </div>
+        <p class="mo-fine" data-aos="fade-up">Sample price breaks. Your confirmed rate appears on the quote.</p>
+      </div>
+    </section>
+
+    <!-- 4. CALCULATOR: a live order builder with custom validation -->
+    <section class="section mo-calc-sec" id="calculator">
+      <div class="container mo-calc">
+        <div class="mo-calc-form">
+          <p class="eyebrow" data-aos="fade-up">Order builder</p>
+          <h2 class="mo-title" data-split>Build a sample order.</h2>
+          <form class="mo-form" id="calcForm" novalidate>
+            <div class="form-group">
+              <label for="calcCat">Category</label>
+              <select id="calcCat" name="category">
+                <option value="men" data-moq="6" data-price="18.90">Men · Blazers · MOQ 6</option>
+                <option value="women" data-moq="12" data-price="9.40" selected>Women · Satin · MOQ 12</option>
+                <option value="kids" data-moq="12" data-price="4.90">Kids · Everyday · MOQ 12</option>
+                <option value="workwear" data-moq="12" data-price="8.20">Workwear pack · MOQ 12</option>
+              </select>
+              <span class="error-msg" data-error-for="calcCat"></span>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="calcStyles">Number of styles</label>
+                <input id="calcStyles" name="styles" type="text" inputmode="numeric" value="2" autocomplete="off">
+                <span class="error-msg" data-error-for="calcStyles"></span>
+              </div>
+              <div class="form-group">
+                <label for="calcQty">Pieces per style</label>
+                <input id="calcQty" name="qty" type="text" inputmode="numeric" value="12" autocomplete="off">
+                <span class="error-msg" data-error-for="calcQty"></span>
+              </div>
+            </div>
+          </form>
+        </div>
+        <div class="mo-ticket" aria-live="polite">
+          <p class="mo-ticket-label">Your sample order</p>
+          <p class="mo-ticket-total"><span class="mo-cur">$</span><span id="ticketTotal">0</span></p>
+          <dl class="mo-ticket-rows">
+            <div><dt>Pieces</dt><dd id="ticketPieces">0</dd></div>
+            <div><dt>Unit price</dt><dd id="ticketUnit">$0.00</dd></div>
+            <div><dt>Shipping</dt><dd id="ticketShip">Calculated</dd></div>
+          </dl>
+          <div class="mo-ticket-bar" aria-hidden="true"><span id="ticketBar"></span></div>
+          <p class="mo-ticket-note" id="ticketNote">Add $1,500 to unlock free shipping on bulk orders.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. RECEIPT: a sample invoice that prints one line at a time -->
+    <section class="section mo-receipt-sec">
+      <div class="container mo-receipt-wrap">
+        <div class="mo-receipt-copy">
+          <p class="eyebrow" data-aos="fade-up">A sample order</p>
+          <h2 class="mo-title" data-split>Every line, <em>printed in full.</em></h2>
+          <p class="mo-sub" data-aos="fade-up" data-aos-delay="120">No surprise charges at dispatch. What you see on the quote is what arrives on the invoice.</p>
+          <figure class="mo-receipt-photo" data-aos="fade-up">
+            <img src="../assets/images/scenes/scene-02-studio.webp" alt="Four people in colourful knitwear and denim, with skateboards and a BMX bike, against a white wall" loading="lazy" style="object-position: 50% 15%">
+          </figure>
+        </div>
+        <div class="mo-receipt" id="receipt">
+          <p class="mo-receipt-head">THREADLINE · TRADE INVOICE</p>
+          <p class="mo-receipt-meta">Sample · Ref TL-0001</p>
+          <ul class="mo-receipt-lines">
+            <li><span>Satin slip dress · 12 pcs</span><span>$112.80</span></li>
+            <li><span>Tailored blazer · 6 pcs</span><span>$113.40</span></li>
+            <li><span>Everyday kids tee · 24 pcs</span><span>$117.60</span></li>
+            <li><span>Workwear pack · 12 pcs</span><span>$98.40</span></li>
+          </ul>
+          <div class="mo-receipt-sum">
+            <p><span>Subtotal</span><span>$442.20</span></p>
+            <p><span>Shipping</span><span class="mo-free">Free</span></p>
+            <p class="mo-receipt-total"><span>Total</span><span>$442.20</span></p>
+          </div>
+          <p class="mo-receipt-foot">Thank you for ordering in trade.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. FREE SHIPPING TRACK: product tokens slide onto a shipping line -->
+    <section class="section mo-track-sec">
+      <div class="container">
+        <header class="mo-track-head">
+          <p class="eyebrow" data-aos="fade-up">Free shipping</p>
+          <h2 class="mo-title" data-split>Where the free shipping <em>begins.</em></h2>
+        </header>
+        <div class="mo-track" id="moTrack">
+          <div class="mo-track-line"><span class="mo-track-fill" id="trackFill"></span></div>
+          <div class="mo-track-mark mo-track-start"><span>$0</span></div>
+          <div class="mo-track-mark mo-track-end"><span>$1,500</span><small>Free shipping</small></div>
+          <div class="mo-token" style="--x:12%"><img src="../assets/images/pexels-rachel-claire-5864245.webp" alt="" loading="lazy"><span>$112</span></div>
+          <div class="mo-token" style="--x:32%"><img src="../assets/images/pexels-sabbythefreeelf-37080686.webp" alt="" loading="lazy"><span>$340</span></div>
+          <div class="mo-token" style="--x:54%"><img src="../assets/images/pexels-cottonbro-9834926.webp" alt="" loading="lazy"><span>$720</span></div>
+          <div class="mo-token" style="--x:76%"><img src="../assets/images/pexels-ron-lach-8386669.webp" alt="" loading="lazy"><span>$1,180</span></div>
+          <div class="mo-token" style="--x:94%"><img src="../assets/images/pexels-shvetsa-5325696.webp" alt="" loading="lazy"><span>$1,560</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. MIX & MATCH: three photographs that merge where the rules overlap -->
+    <section class="section mo-mix-sec">
+      <div class="container mo-mix">
+        <div class="mo-mix-stage" data-mix>
+          <figure class="mo-circle c1"><img src="../assets/images/pexels-arina-krasnikova-5424922.webp" alt="Two women choosing garments" loading="lazy"><figcaption>Sizes</figcaption></figure>
+          <figure class="mo-circle c2"><img src="../assets/images/pexels-shkrabaanthony-7081104.webp" alt="A group in knitwear" loading="lazy"><figcaption>Colours</figcaption></figure>
+          <figure class="mo-circle c3"><img src="../assets/images/pexels-biravencrow-33327425.webp" alt="A store floor with hanging garments" loading="lazy"><figcaption>Styles</figcaption></figure>
+          <p class="mo-mix-centre">Mix within a case</p>
+        </div>
+        <div class="mo-mix-copy">
+          <p class="eyebrow" data-aos="fade-up">Mix &amp; match</p>
+          <h2 class="mo-title" data-split>One minimum, <em>many combinations.</em></h2>
+          <ul class="mo-mix-list">
+            <li data-aos="fade-up"><i class="fa-solid fa-ruler-combined"></i> Mixed sizes within one style count toward its minimum.</li>
+            <li data-aos="fade-up" data-aos-delay="100"><i class="fa-solid fa-palette"></i> Colourways of one style can be split across the order.</li>
+            <li data-aos="fade-up" data-aos-delay="200"><i class="fa-solid fa-layer-group"></i> Styles in the same category add up to the category total.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. LEAD TIMES: a wide photograph with a week-by-week plan that grows across it -->
+    <section class="mo-plan-sec">
+      <div class="mo-plan-band">
+        <img src="../assets/images/lead-times-denim.webp" alt="Three friends in denim jackets against a grey wall" loading="lazy">
+        <div class="mo-plan-scrim" aria-hidden="true"></div>
+        <div class="container mo-plan-inner">
+          <p class="eyebrow mo-light" data-aos="fade-up">Lead times</p>
+          <h2 class="mo-plan-title" data-split>From confirmed order <em>to dock.</em></h2>
+          <div class="mo-plan-actions" data-aos="fade-up" data-aos-delay="150">
+            <a href="#calculator" class="btn btn-light" data-magnetic>Build an Order</a>
+          </div>
+        </div>
+      </div>
+      <div class="container mo-gantt-wrap">
+        <div class="mo-gantt" id="gantt">
+          <div class="mo-weeks"><span>W1</span><span>W2</span><span>W3</span><span>W4</span><span>W5</span><span>W6</span><span>W7</span><span>W8</span><span>W9</span><span>W10</span><span>W11</span><span>W12</span></div>
+          <div class="mo-gantt-row"><span class="mo-gantt-label">Sampling</span><div class="mo-gantt-track"><span class="mo-bar" style="--s:1;--l:2"></span></div></div>
+          <div class="mo-gantt-row"><span class="mo-gantt-label">Cut &amp; sew</span><div class="mo-gantt-track"><span class="mo-bar" style="--s:3;--l:5"></span></div></div>
+          <div class="mo-gantt-row"><span class="mo-gantt-label">Quality check</span><div class="mo-gantt-track"><span class="mo-bar" style="--s:8;--l:2"></span></div></div>
+          <div class="mo-gantt-row"><span class="mo-gantt-label">Dispatch</span><div class="mo-gantt-track"><span class="mo-bar is-gold" style="--s:10;--l:2"></span></div></div>
+        </div>
+        <p class="mo-fine" data-aos="fade-up">Indicative timing for a standard reorder. Your dispatch date is confirmed in writing.</p>
+      </div>
+    </section>
+
+    <!-- 9. TERMS: a sticky photograph beside an accordion of trade terms -->
+    <section class="section mo-terms-sec">
+      <div class="container mo-terms">
+        <div class="mo-terms-side">
+          <p class="eyebrow" data-aos="fade-up">Trade terms</p>
+          <h2 class="mo-title" data-split>Questions we <em>get asked.</em></h2>
+          <figure class="mo-terms-photo" data-aos="fade-up">
+            <img src="../assets/images/pexels-arina-krasnikova-5418887.webp" alt="Two women in a boutique choosing clothes" loading="lazy">
+          </figure>
+        </div>
+        <div class="mo-faq" id="faq">
+          <div class="mo-faq-item is-open">
+            <button class="mo-faq-q" type="button" aria-expanded="true"><span>Can I mix sizes within one style?</span><i class="fa-solid fa-plus"></i></button>
+            <div class="mo-faq-a"><p>Yes. Mixed sizes count toward the style's minimum, so a 12-piece minimum can be any combination of sizes in that style.</p></div>
+          </div>
+          <div class="mo-faq-item">
+            <button class="mo-faq-q" type="button" aria-expanded="false"><span>Do minimums apply to reorders?</span><i class="fa-solid fa-plus"></i></button>
+            <div class="mo-faq-a"><p>Standard minimums apply to reorders too. Standing reorders can be set once and repeated at the same quantity.</p></div>
+          </div>
+          <div class="mo-faq-item">
+            <button class="mo-faq-q" type="button" aria-expanded="false"><span>When is shipping free?</span><i class="fa-solid fa-plus"></i></button>
+            <div class="mo-faq-a"><p>Bulk orders of $1,500 or more ship free. Smaller orders show their shipping cost on the quote before you confirm.</p></div>
+          </div>
+          <div class="mo-faq-item">
+            <button class="mo-faq-q" type="button" aria-expanded="false"><span>Can I get a sample before ordering?</span><i class="fa-solid fa-plus"></i></button>
+            <div class="mo-faq-a"><p>Yes. Request samples for any style and we will send them so you can check fit and fabric first.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. QUOTE: a request form with custom validation -->
+    <section class="section mo-quote-sec" id="quote">
+      <div class="container mo-quote">
+        <div class="mo-quote-copy">
+          <p class="eyebrow" data-aos="fade-up">Ready when you are</p>
+          <h2 class="mo-title" data-split>Get your <em>trade quote.</em></h2>
+          <p class="mo-sub" data-aos="fade-up" data-aos-delay="120">Tell us your category and rough quantity. Our trade team replies within one business day with pricing and dispatch dates.</p>
+          <ul class="mo-quote-points" data-aos="fade-up" data-aos-delay="200">
+            <li><i class="fa-solid fa-check"></i> Written pricing, no surprises</li>
+            <li><i class="fa-solid fa-check"></i> Samples on request</li>
+            <li><i class="fa-solid fa-check"></i> One trade contact for your account</li>
+          </ul>
+        </div>
+        <form class="enquiry-form mo-quote-form" id="quoteForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fullName">Full name</label>
+              <input id="fullName" name="fullName" type="text" autocomplete="name">
+              <span class="error-msg" data-error-for="fullName"></span>
+            </div>
+            <div class="form-group">
+              <label for="company">Business name</label>
+              <input id="company" name="company" type="text" autocomplete="organization">
+              <span class="error-msg" data-error-for="company"></span>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email">Work email</label>
+              <input id="email" name="email" type="email" autocomplete="email">
+              <span class="error-msg" data-error-for="email"></span>
+            </div>
+            <div class="form-group">
+              <label for="quantity">Estimated pieces per style</label>
+              <input id="quantity" name="quantity" type="text" inputmode="numeric">
+              <span class="error-msg" data-error-for="quantity"></span>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="category">Product category</label>
+            <select id="category" name="category">
+              <option value="">Choose a category</option>
+              <option>Men</option>
+              <option>Women</option>
+              <option>Kids</option>
+              <option>Workwear packs</option>
+            </select>
+            <span class="error-msg" data-error-for="category"></span>
+          </div>
+          <button class="btn btn-dark mo-submit" type="submit">Request Quote</button>
+          <p class="form-status" id="quoteStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+
+
+  <!-- Footer (matches header logo) -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand" data-aos="fade-up" data-aos-delay="0">
+        <a href="index.html" class="logo" aria-label="Threadline Wholesale home">
+          <span class="logo-icon"><i class="fa-solid fa-shirt"></i></span>
+          <span class="logo-text">THREADLINE<small>WHOLESALE</small></span>
+        </a>
+        <p>Trade-focused garment supply for men, women and kids. Quality you can reorder with confidence.</p>
+        <div class="socials">
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+        </div>
+      </div>
+      <div class="footer-col" data-aos="fade-up" data-aos-delay="80">
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="index.html#categories">Men</a></li>
+          <li><a href="index.html#categories">Women</a></li>
+          <li><a href="index.html#categories">Kids</a></li>
+          <li><a href="index.html#catalog">Catalog</a></li>
+        </ul>
+      </div>
+      <div class="footer-col" data-aos="fade-up" data-aos-delay="160">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="index.html#team">Meet the Team</a></li>
+          <li><a href="#">Shipping</a></li>
+          <li><a href="#">Returns Policy</a></li>
+        </ul>
+      </div>
+      <div class="footer-col footer-contact" data-aos="fade-up" data-aos-delay="240">
+        <h4>Contact Us</h4>
+        <ul class="footer-contact-list">
+          <li><i class="fa-solid fa-phone" aria-hidden="true"></i><a href="tel:+919876543210">+91 98765 43210</a></li>
+          <li><i class="fa-solid fa-envelope" aria-hidden="true"></i><a href="mailto:trade@threadline.example">trade@threadline.example</a></li>
+          <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>Your street address, Chennai, Tamil Nadu</span></li>
+        </ul>
+      </div>
+      <div class="footer-cta" data-aos="fade-up" data-aos-delay="320">
+        <p class="footer-eyebrow">Let's build your range</p>
+        <p class="footer-headline">Stock your racks with confidence.</p>
+        <a href="contact.html" class="footer-cta-btn">Request samples <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>&copy; 2026 Threadline Wholesale. All rights reserved.</span>
+      <span class="footer-legal"><a href="#">Privacy</a> <a href="#">Terms</a></span>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- Scripts: GSAP, ScrollTrigger, AOS, Lenis (in this order), then main.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

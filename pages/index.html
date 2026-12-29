@@ -1,0 +1,853 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+  <link rel="icon" type="image/png" href="../assets/images/favicon.png">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Threadline Wholesale | Garment Supplier</title>
+  <meta name="description" content="Wholesale clothing and garment supplier for men, women and kids. Bulk collections, transparent pricing and fast dispatch.">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome (icons only) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- AOS 2.3.4 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+
+  <!-- Project styles -->
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/dark-mode.css">
+  <link rel="stylesheet" href="../assets/css/rtl.css">
+</head>
+<body>
+
+  <!-- Premium page loader: a brand mark draws in, then two curtain panels part to reveal the page -->
+  <div class="page-loader" id="pageLoader" aria-hidden="true">
+    <div class="pl-panel pl-top"></div>
+    <div class="pl-panel pl-bottom"></div>
+    <div class="pl-center">
+      <div class="pl-mark">
+        <svg class="pl-ring" viewBox="0 0 120 120" aria-hidden="true" focusable="false"><circle cx="60" cy="60" r="56"/></svg>
+        <span class="pl-icon"><i class="fa-solid fa-shirt"></i></span>
+      </div>
+      <p class="pl-word">Threadline</p>
+      <p class="pl-sub">Wholesale</p>
+    </div>
+    <div class="pl-foot">
+      <div class="pl-track"><span class="pl-bar" id="plBar"></span></div>
+      <p class="pl-count"><span id="cutPercent">0</span>%</p>
+    </div>
+  </div>
+
+  <!-- Reading progress bar -->
+  <div class="progress-bar" aria-hidden="true"></div>
+
+  <!-- Announcement bar -->
+  <div class="top-bar">
+    <span>FREE SHIPPING ON BULK ORDERS OVER $1,500</span>
+    <span class="top-bar-sep">|</span>
+    <span>MOQ FROM 12 PIECES PER STYLE</span>
+  </div>
+
+  <!-- Header (sticky) -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="index.html" class="logo" aria-label="Threadline Wholesale home">
+        <span class="logo-icon"><i class="fa-solid fa-shirt"></i></span>
+        <span class="logo-text">THREADLINE<small>WHOLESALE</small></span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+        <div class="nav-drop" data-drop>
+          <button class="nav-drop-btn active" type="button" aria-expanded="false" aria-controls="homeMenu" aria-current="page">Home <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></button>
+          <div class="nav-drop-menu" id="homeMenu">
+            <a href="index.html" class="active" aria-current="page">Home 1</a>
+            <a href="home-2.html">Home 2</a>
+          </div>
+        </div>
+        <a href="about.html">Our Story</a>
+        <div class="nav-drop" data-drop>
+          <button class="nav-drop-btn " type="button" aria-expanded="false" aria-controls="productsMenu">Products <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></button>
+          <div class="nav-drop-menu" id="productsMenu">
+            <a href="products.html#top">All Products</a>
+            <a href="products.html#men">Men</a>
+            <a href="products.html#women">Women</a>
+            <a href="products.html#kids">Kids</a>
+          </div>
+        </div>
+        <a href="minimum-catalog.html">Catalog</a>
+        <a href="minimum-order.html">Orders</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="header-toggle" id="themeToggle" type="button" aria-label="Toggle dark mode" title="Dark mode">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+        <button class="header-toggle dir-toggle" id="dirToggle" type="button" aria-label="Switch to right-to-left layout" title="Switch layout direction">
+          <span class="dir-label">RTL</span>
+        </button>
+        <a href="#enquiry" class="btn btn-dark header-cta">Request Quote</a>
+        <button class="icon-btn menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- 1. HERO -->
+    <section class="hero hero-stage" id="heroStage" data-ink="dark" style="--tone:#fbfbfb">
+      <div class="container stage-grid">
+        <div class="stage-copy">
+          <p class="eyebrow" data-aos="fade-up">Wholesale Season 2026 · Now Open</p>
+          <h1 class="hero-title stage-title" data-aos="fade-up" data-aos-delay="100">Stand out<br><em>without the guesswork.</em></h1>
+          <p class="stage-text" data-aos="fade-up" data-aos-delay="200">Men's, women's and kids' collections at trade prices, with transparent minimum orders and reliable dispatch to retailers.</p>
+          <div class="hero-actions" data-aos="fade-up" data-aos-delay="300">
+            <a href="#categories" class="btn btn-light">Shop Collections</a>
+            <a href="#team" class="btn btn-outline-light">Meet the Team</a>
+          </div>
+          <div class="stage-social" data-aos="fade-up" data-aos-delay="400">
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          </div>
+        </div>
+
+        <div class="stage-visual" data-aos="fade-left" data-aos-delay="150">
+          <div class="stage-frames">
+            <figure class="stage-slide is-active" data-tone="#fbfbfb" data-ink="dark" data-name="Ivory Puffer Jacket" data-price="$149" data-was="$199" data-caption="Confidence, wrapped in warmth" aria-hidden="false">
+              <div class="stage-frame"><img src="../assets/images/puffer-ivory.webp" alt="Ivory puffer jacket"></div>
+            </figure>
+            <figure class="stage-slide" data-tone="#4f4e4d" data-ink="light" data-name="Glossy Black Puffer" data-price="$159" data-was="$199" data-caption="Bold from every angle" aria-hidden="true">
+              <div class="stage-frame"><img src="../assets/images/puffer-black.webp" alt="Glossy black puffer jacket"></div>
+            </figure>
+            <figure class="stage-slide" data-tone="#cf4040" data-ink="light" data-name="Red Quilted Puffer" data-price="$139" data-was="$179" data-caption="Warm colour, sharp fit" aria-hidden="true">
+              <div class="stage-frame"><img src="../assets/images/puffer-red.webp" alt="Red quilted puffer jacket"></div>
+            </figure>
+            <figure class="stage-slide" data-tone="#182041" data-ink="light" data-name="Navy Glossy Puffer" data-price="$149" data-was="$189" data-caption="Classic navy, all winter" aria-hidden="true">
+              <div class="stage-frame"><img src="../assets/images/puffer-navy.webp" alt="Navy glossy puffer jacket"></div>
+            </figure>
+          </div>
+          <p class="stage-caption" id="stageCaption">Confidence, wrapped in warmth</p>
+        </div>
+
+        <aside class="stage-info" data-aos="fade-up" data-aos-delay="250" aria-label="Featured product">
+          <p class="stage-kicker">Featured this week</p>
+          <h2 class="stage-name" id="stageName">Ivory Puffer Jacket</h2>
+          <p class="stage-price"><span id="stagePrice">$149</span><s id="stageWas">$199</s></p>
+          <p class="stage-moq">Trade price per piece · MOQ 12</p>
+          <p class="stage-sizes-label">Choose your size</p>
+          <div class="stage-sizes" role="group" aria-label="Size">
+            <button class="stage-size" type="button" data-size="XS" aria-pressed="false">XS</button><button class="stage-size" type="button" data-size="S" aria-pressed="false">S</button><button class="stage-size is-selected" type="button" data-size="M" aria-pressed="true">M</button><button class="stage-size" type="button" data-size="L" aria-pressed="false">L</button><button class="stage-size" type="button" data-size="XL" aria-pressed="false">XL</button>
+          </div>
+          <a href="#enquiry" class="btn btn-light stage-cta">Request pricing <i class="fa-solid fa-arrow-right"></i></a>
+        </aside>
+      </div>
+
+      <div class="stage-foot">
+        <div class="container stage-foot-inner">
+          <div class="stage-dots">
+            <button class="stage-dot is-active" type="button" data-index="0" aria-label="Show product 1"></button><button class="stage-dot" type="button" data-index="1" aria-label="Show product 2"></button><button class="stage-dot" type="button" data-index="2" aria-label="Show product 3"></button><button class="stage-dot" type="button" data-index="3" aria-label="Show product 4"></button>
+          </div>
+          <div class="stage-arrows">
+            <button class="stage-arrow" id="stagePrev" type="button" aria-label="Previous product"><i class="fa-solid fa-arrow-left"></i></button>
+            <button class="stage-arrow" id="stageNext" type="button" aria-label="Next product"><i class="fa-solid fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. SHOP BY CATEGORY -->
+    <section class="section categories" id="categories">
+      <div class="container">
+        <header class="section-head" data-aos="fade-up">
+          <p class="eyebrow">Shop by Category</p>
+          <h2 class="section-title">Everything Your Racks Need</h2>
+        </header>
+
+        <div class="category-grid">
+          <a href="#" class="category-item" data-aos="fade-up" data-aos-delay="0">
+            <span class="category-circle"><img src="../assets/images/pexels-shkrabaanthony-7081122.webp" alt="Men's shirts" loading="lazy"></span>
+            <span class="category-name">Men</span>
+          </a>
+          <a href="#" class="category-item" data-aos="fade-up" data-aos-delay="80">
+            <span class="category-circle"><img src="../assets/images/pexels-arina-krasnikova-5418934.webp" alt="Women's fashion" loading="lazy"></span>
+            <span class="category-name">Women</span>
+          </a>
+          <a href="#" class="category-item" data-aos="fade-up" data-aos-delay="160">
+            <span class="category-circle"><img src="../assets/images/pexels-cottonbro-7969812.webp" alt="Kids clothing" loading="lazy"></span>
+            <span class="category-name">Kids</span>
+          </a>
+          <a href="#" class="category-item" data-aos="fade-up" data-aos-delay="240">
+            <span class="category-circle"><img src="../assets/images/pexels-rachel-claire-5864245.webp" alt="Fabric samples" loading="lazy"></span>
+            <span class="category-name">Fabrics</span>
+          </a>
+          <a href="#" class="category-item" data-aos="fade-up" data-aos-delay="320">
+            <span class="category-circle"><img src="../assets/images/pexels-arina-krasnikova-5424922.webp" alt="Knitwear" loading="lazy"></span>
+            <span class="category-name">Knitwear</span>
+          </a>
+          <a href="#" class="category-item" data-aos="fade-up" data-aos-delay="400">
+            <span class="category-circle"><img src="../assets/images/pexels-ron-lach-8386669.webp" alt="Dresses" loading="lazy"></span>
+            <span class="category-name">Dresses</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. BULK COLLECTIONS (stacked cards) -->
+    <section class="section collections">
+      <div class="container">
+        <header class="section-head" data-aos="fade-up">
+          <p class="eyebrow">Bulk Collections</p>
+          <h2 class="section-title">Curated Packs for Every Season</h2>
+        </header>
+
+        <div class="pack-list">
+          <article class="pack" data-pack>
+            <div class="pack-media"><img src="../assets/images/pexels-arina-krasnikova-5418887.webp" alt="Spring essentials pack" loading="lazy"></div>
+            <div class="pack-body">
+              <p class="pack-num" data-pack-item>01 <span>/ 02</span></p>
+              <span class="pack-tag" data-pack-item>Spring Pack</span>
+              <h3 data-pack-item>Spring Essentials</h3>
+              <p class="pack-desc" data-pack-item>Lightweight tops, shirts and linen blends for the warmer months. Sold in mixed-size cartons.</p>
+              <ul class="pack-specs" data-pack-item><li><i class="fa-solid fa-box-open"></i> 12 pcs per style</li><li><i class="fa-solid fa-ruler"></i> Mixed sizes XS to XL</li><li><i class="fa-solid fa-tag"></i> From $6.80 / pc</li></ul>
+              <div class="pack-actions" data-pack-item>
+                <a href="#enquiry" class="btn btn-dark">Request pack pricing</a>
+                <a href="#enquiry" class="link-arrow">Sample this pack <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </article>
+          <article class="pack pack-reverse" data-pack>
+            <div class="pack-media"><img src="../assets/images/pexels-daniel-duarte-270529097-27785714__1_.webp" alt="Denim workwear jacket and jeans" loading="lazy"></div>
+            <div class="pack-body">
+              <p class="pack-num" data-pack-item>02 <span>/ 02</span></p>
+              <span class="pack-tag" data-pack-item>Workwear</span>
+              <h3 data-pack-item>Retail Core Range</h3>
+              <p class="pack-desc" data-pack-item>Year-round basics in dependable fabrics, with consistent sizing and reorder-friendly colourways.</p>
+              <ul class="pack-specs" data-pack-item><li><i class="fa-solid fa-box-open"></i> 24 pcs per carton</li><li><i class="fa-solid fa-ruler"></i> Full size run</li><li><i class="fa-solid fa-tag"></i> From $8.20 / pc</li></ul>
+              <div class="pack-actions" data-pack-item>
+                <a href="#enquiry" class="btn btn-dark">Request pack pricing</a>
+                <a href="#enquiry" class="link-arrow">Sample this pack <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </article>
+                  </div>
+      </div>
+    </section>
+
+    <!-- 11. SHOWCASE -->
+    <section class="section showcase" id="showcase">
+      <div class="container">
+        <header class="section-head" data-aos="fade-up">
+          <p class="eyebrow">Season Showcase</p>
+          <h2 class="section-title">The Summer Edit</h2>
+          <p class="section-sub">Flick through this season's looks. Each one floods the screen as it arrives.</p>
+        </header>
+
+        <div class="siesta" id="siesta" data-aos="fade-up">
+          <span class="siesta-halo" aria-hidden="true"></span>
+          <div class="siesta-deck" id="siestaDeck">
+            <div class="siesta-card" aria-hidden="true"><img src="../assets/images/pexels-arina-krasnikova-5418934.webp" alt=""></div>
+            <div class="siesta-card" aria-hidden="true"><img src="../assets/images/pexels-cottonbro-9834926.webp" alt=""></div>
+            <div class="siesta-card" aria-hidden="true"><img src="../assets/images/pexels-rachel-claire-5864245.webp" alt=""></div>
+            <div class="siesta-card" aria-hidden="true"><img src="../assets/images/pexels-shvetsa-5325696.webp" alt=""></div>
+            <div class="siesta-card" aria-hidden="true"><img src="../assets/images/pexels-shkrabaanthony-7081104.webp" alt=""></div>
+            <div class="siesta-card" aria-hidden="true"><img src="../assets/images/pexels-biravencrow-33327425.webp" alt=""></div>
+            <div class="siesta-phone">
+              <div class="siesta-screen" id="siestaScreen">
+                <img class="siesta-plate" src="../assets/images/pexels-arina-krasnikova-5418934.webp" alt="Woman in a neutral knit top holding a black hanger" data-title="Everyday Knits" data-tint="#d9cbb8">
+                <img class="siesta-plate" src="../assets/images/pexels-cottonbro-9834926.webp" alt="Woman in an orange tailored suit walking outdoors" data-title="Tailored Suits" data-tint="#e0a27a">
+                <img class="siesta-plate" src="../assets/images/pexels-rachel-claire-5864245.webp" alt="Rail of shirts in a boutique" data-title="Shirting Stock" data-tint="#b8c6d6">
+                <img class="siesta-plate" src="../assets/images/pexels-shvetsa-5325696.webp" alt="Group of people in denim outfits" data-title="Denim Edit" data-tint="#8fa9c9">
+                <img class="siesta-plate" src="../assets/images/pexels-shkrabaanthony-7081104.webp" alt="Group wearing colourful knitwear" data-title="Kids Colour" data-tint="#efd27a">
+                <img class="siesta-plate" src="../assets/images/pexels-biravencrow-33327425.webp" alt="Store rail with yellow framed prints" data-title="Boutique Floor" data-tint="#d8c0a0">
+              </div>
+              <span class="siesta-notch" aria-hidden="true"></span>
+            </div>
+            <button class="siesta-arrow siesta-prev" type="button" aria-label="Previous look"><i class="fa-solid fa-chevron-left"></i></button>
+            <button class="siesta-arrow siesta-next" type="button" aria-label="Next look"><i class="fa-solid fa-chevron-right"></i></button>
+          </div>
+          <div class="siesta-meta">
+            <p class="siesta-caption" id="siestaCaption">01 · Everyday Knits</p>
+            <div class="siesta-progress" aria-hidden="true"><span id="siestaBar"></span></div>
+            <div class="siesta-dots">
+          <button class="siesta-dot" type="button" aria-label="Show look 1"></button>
+          <button class="siesta-dot" type="button" aria-label="Show look 2"></button>
+          <button class="siesta-dot" type="button" aria-label="Show look 3"></button>
+          <button class="siesta-dot" type="button" aria-label="Show look 4"></button>
+          <button class="siesta-dot" type="button" aria-label="Show look 5"></button>
+          <button class="siesta-dot" type="button" aria-label="Show look 6"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- 4. MARQUEE BAND -->
+    <section class="marquee-band" aria-label="Trade highlights">
+      <div class="marquee-track" id="marqueeTrack">
+        <div class="marquee-group">
+          <span><i class="fa-solid fa-boxes-stacked"></i> Bulk Pricing</span>
+          <span><i class="fa-solid fa-tags"></i> Custom Labels</span>
+          <span><i class="fa-solid fa-truck-fast"></i> Fast Dispatch</span>
+          <span><i class="fa-solid fa-scissors"></i> Private Label</span>
+          <span><i class="fa-solid fa-certificate"></i> Quality Checked</span>
+        </div>
+        <div class="marquee-group" aria-hidden="true">
+          <span><i class="fa-solid fa-boxes-stacked"></i> Bulk Pricing</span>
+          <span><i class="fa-solid fa-tags"></i> Custom Labels</span>
+          <span><i class="fa-solid fa-truck-fast"></i> Fast Dispatch</span>
+          <span><i class="fa-solid fa-scissors"></i> Private Label</span>
+          <span><i class="fa-solid fa-certificate"></i> Quality Checked</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. NEW ARRIVALS -->
+    <section class="section tee-rail" id="teeRail" aria-label="New collection">
+      <div class="container">
+        <header class="tee-rail-head" data-aos="fade-up">
+          <p class="tee-rail-eyebrow">New collection <span aria-hidden="true">|</span> Premium streetwear</p>
+        </header>
+        <div class="tee-rail" data-aos="fade-up">
+          <div class="tee-rail-rod" aria-hidden="true"></div>
+          <div class="tee-rail-row">
+            <button type="button" class="tee-card" data-name="Forest Green Brooklyn Tee">
+              <span class="tee-tag tee-tag-alert">Only 3 left</span>
+              <span class="tee-figure">
+                <img class="tee-hanger tee-hanger-top" src="../assets/images/tees/hanger-top.webp" alt="" aria-hidden="true">
+                <img class="tee-hanger" src="../assets/images/tees/hanger.webp" alt="" aria-hidden="true">
+                <img class="tee-side" src="../assets/images/tees/green-side.webp" alt="Forest green tee, side view" loading="lazy">
+                <img class="tee-front" src="../assets/images/tees/green-front.webp" alt="Forest green tee, front view" loading="lazy">
+              </span>
+            </button>
+            <button type="button" class="tee-card" data-name="Urban Oversized Black Tee">
+              <span class="tee-tag tee-tag-sale">-20%</span>
+              <span class="tee-figure">
+                <img class="tee-hanger tee-hanger-top" src="../assets/images/tees/hanger-top.webp" alt="" aria-hidden="true">
+                <img class="tee-hanger" src="../assets/images/tees/hanger.webp" alt="" aria-hidden="true">
+                <img class="tee-side" src="../assets/images/tees/black-side.webp" alt="Black oversized tee, side view" loading="lazy">
+                <img class="tee-front" src="../assets/images/tees/black-front.webp" alt="Black oversized tee, front view" loading="lazy">
+              </span>
+            </button>
+            <button type="button" class="tee-card" data-name="Sand Oversized Tee">
+              <span class="tee-tag tee-tag-new">New</span>
+              <span class="tee-figure">
+                <img class="tee-hanger tee-hanger-top" src="../assets/images/tees/hanger-top.webp" alt="" aria-hidden="true">
+                <img class="tee-hanger" src="../assets/images/tees/hanger.webp" alt="" aria-hidden="true">
+                <img class="tee-side" src="../assets/images/tees/sand-side.webp" alt="Sand oversized tee, side view" loading="lazy">
+                <img class="tee-front" src="../assets/images/tees/sand-front.webp" alt="Sand oversized tee, front view" loading="lazy">
+              </span>
+            </button>
+            <button type="button" class="tee-card" data-name="Dream Big Graphic Tee">
+              
+              <span class="tee-figure">
+                <img class="tee-hanger tee-hanger-top" src="../assets/images/tees/hanger-top.webp" alt="" aria-hidden="true">
+                <img class="tee-hanger" src="../assets/images/tees/hanger.webp" alt="" aria-hidden="true">
+                <img class="tee-side" src="../assets/images/tees/white-side.webp" alt="White graphic tee, side view" loading="lazy">
+                <img class="tee-front" src="../assets/images/tees/white-front.webp" alt="White graphic tee, front view" loading="lazy">
+              </span>
+            </button>
+          </div>
+        </div>
+        <div class="tee-rail-caption" aria-live="polite">
+          <p class="tee-name" id="teeName">Forest Green Brooklyn Tee</p>
+          <a class="tee-shop" href="products.html">Shop the Collection</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section arrivals">
+      <div class="container">
+        <header class="section-head" data-aos="fade-up">
+          <p class="eyebrow">New Arrivals</p>
+          <h2 class="section-title">Fresh Styles This Week</h2>
+        </header>
+
+        <div class="product-grid">
+          <article class="product-card" data-aos="fade-up" data-aos-delay="0">
+            <div class="product-media"><img src="../assets/images/pexels-arina-krasnikova-5424922.webp" alt="Ribbed knit tank top" loading="lazy" data-zoom></div>
+            <button class="wish-btn" type="button" aria-label="Save to wishlist"><i class="fa-regular fa-heart"></i></button>
+            <div class="product-info">
+              <h3>Ribbed Knit Tank</h3>
+              <p class="product-meta">MOQ 12 · Women</p>
+              <p class="product-price">$6.80 <span>/ unit</span></p>
+              <div class="swatches" aria-label="Available colours"><span style="background:#f4efe6"></span><span style="background:#8c7b6b"></span><span style="background:#1a1a1a"></span></div>
+            </div>
+          </article>
+
+          <article class="product-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="product-media"><img src="../assets/images/pexels-sabbythefreeelf-37080686.webp" alt="Satin slip dress" loading="lazy" data-zoom></div>
+            <button class="wish-btn" type="button" aria-label="Save to wishlist"><i class="fa-regular fa-heart"></i></button>
+            <div class="product-info">
+              <h3>Satin Slip Dress</h3>
+              <p class="product-meta">MOQ 12 · Women</p>
+              <p class="product-price">$9.40 <span>/ unit</span></p>
+              <div class="swatches" aria-label="Available colours"><span style="background:#1a1a1a"></span><span style="background:#7a2e2e"></span><span style="background:#d7c9b5"></span></div>
+            </div>
+          </article>
+
+          <article class="product-card" data-aos="fade-up" data-aos-delay="200">
+            <div class="product-media"><img src="../assets/images/pexels-cottonbro-5319503.webp" alt="Tailored men's blazer" loading="lazy" data-zoom></div>
+            <button class="wish-btn" type="button" aria-label="Save to wishlist"><i class="fa-regular fa-heart"></i></button>
+            <div class="product-info">
+              <h3>Tailored Blazer</h3>
+              <p class="product-meta">MOQ 6 · Men</p>
+              <p class="product-price">$18.90 <span>/ unit</span></p>
+              <div class="swatches" aria-label="Available colours"><span style="background:#c9b79c"></span><span style="background:#2c3e50"></span></div>
+            </div>
+          </article>
+
+          <article class="product-card" data-aos="fade-up" data-aos-delay="300">
+            <div class="product-media"><img src="../assets/images/pexels-shvetsa-5325696.webp" alt="High waist wide leg trousers" loading="lazy" data-zoom></div>
+            <button class="wish-btn" type="button" aria-label="Save to wishlist"><i class="fa-regular fa-heart"></i></button>
+            <div class="product-info">
+              <h3>Wide Leg Trousers</h3>
+              <p class="product-meta">MOQ 12 · Women</p>
+              <p class="product-price">$11.20 <span>/ unit</span></p>
+              <div class="swatches" aria-label="Available colours"><span style="background:#e8dfd0"></span><span style="background:#1a1a1a"></span><span style="background:#4a5d4e"></span></div>
+            </div>
+          </article>
+        </div>
+
+        <div class="center-action" data-aos="fade-up">
+          <a href="#catalog" class="btn btn-outline-dark">View All New Arrivals</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5B. BEST SELLERS (sticky split) -->
+    <section class="section sticky-split">
+      <div class="container ss-grid">
+        <div class="ss-left">
+          <p class="eyebrow" data-aos="fade-up">Best Sellers</p>
+          <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">Best sellers this season</h2>
+          <p class="section-sub" data-aos="fade-up" data-aos-delay="200">Our most reordered styles. Each one ships from stock and comes in the full size range.</p>
+          <a href="#catalog" class="btn btn-outline-dark" data-aos="fade-up" data-aos-delay="300">Browse all styles</a>
+        </div>
+        <div class="ss-right">
+          <article class="ss-card" style="--i:0">
+            <div class="ss-media"><img src="../assets/images/pexels-rachel-claire-5864245.webp" alt="Rail of shirts in a boutique" loading="lazy"></div>
+            <div class="ss-info">
+              <h3>Classic oxford shirt</h3>
+              <p>Easy-iron cotton with a button-down collar. Available in 8 colours and sizes S to 3XL.</p>
+              <ul class="ss-meta">
+                <li><i class="fa-solid fa-barcode"></i> TW-SH-310</li>
+                <li><i class="fa-solid fa-rotate"></i> Reordered by 58% of accounts</li>
+                <li><i class="fa-solid fa-tag"></i> From $7.20 / pc</li>
+              </ul>
+            </div>
+          </article>
+          <article class="ss-card" style="--i:1">
+            <div class="ss-media"><img src="../assets/images/pexels-arina-krasnikova-5424922.webp" alt="Ribbed knit tank top" loading="lazy"></div>
+            <div class="ss-info">
+              <h3>Ribbed knit tank top</h3>
+              <p>Soft stretch rib that holds its shape through repeated washing.</p>
+              <ul class="ss-meta">
+                <li><i class="fa-solid fa-barcode"></i> TW-KN-140</li>
+                <li><i class="fa-solid fa-rotate"></i> Reordered by 48% of accounts</li>
+                <li><i class="fa-solid fa-tag"></i> From $5.60 / pc</li>
+              </ul>
+            </div>
+          </article>
+          <article class="ss-card" style="--i:2">
+            <div class="ss-media"><img src="../assets/images/pexels-sabbythefreeelf-37080686.webp" alt="Satin slip dress" loading="lazy"></div>
+            <div class="ss-info">
+              <h3>Satin slip dress</h3>
+              <p>Fluid satin with adjustable straps, cut for warm-weather retail.</p>
+              <ul class="ss-meta">
+                <li><i class="fa-solid fa-barcode"></i> TW-DR-220</li>
+                <li><i class="fa-solid fa-rotate"></i> Reordered by 41% of accounts</li>
+                <li><i class="fa-solid fa-tag"></i> From $11.90 / pc</li>
+              </ul>
+            </div>
+          </article>
+          <article class="ss-card" style="--i:3">
+            <div class="ss-media"><img src="../assets/images/pexels-shvetsa-5325696.webp" alt="High waist wide leg trousers" loading="lazy"></div>
+            <div class="ss-info">
+              <h3>High waist wide leg trousers</h3>
+              <p>Structured crepe with a relaxed leg, sized from XS to XL.</p>
+              <ul class="ss-meta">
+                <li><i class="fa-solid fa-barcode"></i> TW-TR-180</li>
+                <li><i class="fa-solid fa-rotate"></i> Reordered by 66% of accounts</li>
+                <li><i class="fa-solid fa-tag"></i> From $9.40 / pc</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- 6. STATS / COUNTERS -->
+    <section class="section stats">
+      <div class="container stats-grid">
+        <div class="stat-item" data-aos="fade-up">
+          <span class="stat-number"><span data-count="1200">0</span>+</span>
+          <span class="stat-label">Styles in Stock</span>
+        </div>
+        <div class="stat-item" data-aos="fade-up" data-aos-delay="100">
+          <span class="stat-number"><span data-count="850">0</span>+</span>
+          <span class="stat-label">Retail Partners</span>
+        </div>
+        <div class="stat-item" data-aos="fade-up" data-aos-delay="200">
+          <span class="stat-number"><span data-count="48">0</span>h</span>
+          <span class="stat-label">Average Dispatch</span>
+        </div>
+        <div class="stat-item" data-aos="fade-up" data-aos-delay="300">
+          <span class="stat-number"><span data-count="98">0</span>%</span>
+          <span class="stat-label">On-time Delivery</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. LOOKBOOK -->
+    <section class="section lookbook">
+      <div class="container">
+        <header class="section-head" data-aos="fade-up">
+          <p class="eyebrow">Lookbook</p>
+          <h2 class="section-title">Styled for Your Store</h2>
+          <p class="section-sub">See how our collections come together on the floor, then order the pieces you love.</p>
+        </header>
+
+        <div class="lookbook-grid">
+          <figure class="lookbook-item tall" data-aos="fade-up" data-aos-delay="0">
+            <img src="../assets/images/pexels-cottonbro-7969812.webp" alt="Group of young people wearing bold colourful outfits" loading="lazy">
+            <figcaption><span>Look 01</span>Street Colour</figcaption>
+          </figure>
+          <figure class="lookbook-item" data-aos="fade-up" data-aos-delay="100">
+            <img src="../assets/images/pexels-shkrabaanthony-7081104.webp" alt="Models in yellow and sand knitwear" loading="lazy">
+            <figcaption><span>Look 02</span>Layered Knits</figcaption>
+          </figure>
+          <figure class="lookbook-item" data-aos="fade-up" data-aos-delay="200">
+            <img src="../assets/images/pexels-cottonbro-5319503.webp" alt="Group of people in sportswear on an open road" loading="lazy">
+            <figcaption><span>Look 03</span>Athleisure</figcaption>
+          </figure>
+          <figure class="lookbook-item wide" data-aos="fade-up" data-aos-delay="300">
+            <img src="../assets/images/pexels-arina-krasnikova-5418887.webp" alt="Two women choosing garments in a boutique" loading="lazy">
+            <figcaption><span>Look 04</span>Shop Floor Edit</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. PROMO BANNER + CATALOG -->
+    <section class="section promo" id="catalog">
+      <div class="container">
+        <div class="promo-banner" data-aos="fade-up">
+          <div class="promo-media" data-zoom-wrap>
+            <img src="../assets/images/pexels-shkrabaanthony-7081122.webp" alt="Retail store interior with garments" data-parallax data-speed="8" loading="lazy">
+          </div>
+          <div class="promo-content">
+            <p class="eyebrow">Trade Catalog 2026</p>
+            <h2>Spring Restock Event</h2>
+            <p>Get up to 15% off first orders placed before month end, plus free samples on request.</p>
+            <div class="promo-actions">
+              <a href="#" class="btn btn-light" id="catalogDownload"><i class="fa-solid fa-file-arrow-down"></i> Download Catalog</a>
+              <a href="#enquiry" class="btn btn-outline-light">Request Samples</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- X3. KINETIC RHYTHM (words fill in as you scroll) -->
+    <section class="kinetic" id="kinetic">
+      <div class="container kin-wrap">
+        <p class="eyebrow">Our Rhythm</p>
+        <h2 class="kin-title" aria-label="Cut. Stitch. Stock. Repeat.">
+          <span class="kin-line"><span>Cut.</span><span class="kin-media"><img src="../assets/images/pexels-biravencrow-33327425.webp" alt="Workwear rail" loading="lazy"></span></span>
+          <span class="kin-line kin-r"><span>Stitch.</span><span class="kin-media"><img src="../assets/images/pexels-shkrabaanthony-7081122.webp" alt="Retail interior" loading="lazy"></span></span>
+          <span class="kin-line"><span>Stock.</span><span class="kin-media"><img src="../assets/images/pexels-arina-krasnikova-5418934.webp" alt="Garments on a rail" loading="lazy"></span></span>
+          <span class="kin-line kin-r"><span>Repeat.</span><span class="kin-media"><img src="../assets/images/pexels-cottonbro-9834926.webp" alt="Tailored suit" loading="lazy"></span></span>
+        </h2>
+        <div class="kin-stats">
+          <div class="kin-stat"><strong><span data-kin-count="850">0</span>+</strong><span>retail partners</span></div>
+          <div class="kin-stat"><strong><span data-kin-count="12">0</span></strong><span>pieces minimum per style</span></div>
+          <div class="kin-stat"><strong><span data-kin-count="48">0</span>h</strong><span>average dispatch time</span></div>
+        </div>
+      </div>
+    </section>
+
+
+
+    <!-- X2. FABRIC LIBRARY (horizontal scroll gallery) -->
+    <section class="fabric-gallery" id="fabricGallery">
+      <div class="fg-sticky">
+        <div class="fg-head container">
+          <div>
+            <p class="eyebrow">Fabric Library</p>
+            <h2 class="section-title">Scroll through the mills</h2>
+          </div>
+          <p class="fg-count"><span id="fgCur">01</span> / 06</p>
+        </div>
+        <div class="fg-track" id="fgTrack">
+          <figure class="fg-card">
+            <div class="fg-img"><img src="../assets/images/pexels-rachel-claire-5864245.webp" alt="Rail of shirts" loading="lazy"></div>
+            <figcaption><span class="fg-idx">01</span><strong>Oxford cotton</strong><span>Mill A · 120 gsm</span></figcaption>
+          </figure>
+          <figure class="fg-card">
+            <div class="fg-img"><img src="../assets/images/pexels-sabbythefreeelf-37080686.webp" alt="Satin slip dress" loading="lazy"></div>
+            <figcaption><span class="fg-idx">02</span><strong>Satin</strong><span>Mill B · 90 gsm</span></figcaption>
+          </figure>
+          <figure class="fg-card">
+            <div class="fg-img"><img src="../assets/images/pexels-ron-lach-8386669.webp" alt="Dresses" loading="lazy"></div>
+            <figcaption><span class="fg-idx">03</span><strong>Crepe</strong><span>Mill C · 110 gsm</span></figcaption>
+          </figure>
+          <figure class="fg-card">
+            <div class="fg-img"><img src="../assets/images/pexels-shvetsa-5325696.webp" alt="Wide leg trousers" loading="lazy"></div>
+            <figcaption><span class="fg-idx">04</span><strong>Structured twill</strong><span>Mill D · 260 gsm</span></figcaption>
+          </figure>
+          <figure class="fg-card">
+            <div class="fg-img"><img src="../assets/images/pexels-cottonbro-7969812.webp" alt="Colourful outfits" loading="lazy"></div>
+            <figcaption><span class="fg-idx">05</span><strong>Jersey</strong><span>Mill E · 180 gsm</span></figcaption>
+          </figure>
+          <figure class="fg-card">
+            <div class="fg-img"><img src="../assets/images/pexels-arina-krasnikova-5424922.webp" alt="Knitwear" loading="lazy"></div>
+            <figcaption><span class="fg-idx">06</span><strong>Ribbed knit</strong><span>Mill F · 220 gsm</span></figcaption>
+          </figure>
+        </div>
+        <div class="fg-bar" aria-hidden="true"><span id="fgBar"></span></div>
+      </div>
+    </section>
+
+
+
+
+    <!-- 12. TEAM ROSTER -->
+    <section class="section team" id="team">
+      <div class="container">
+        <header class="section-head" data-aos="fade-up">
+          <p class="eyebrow">Our People</p>
+          <h2 class="section-title">Meet the Team</h2>
+        </header>
+
+        <div class="team-top" data-aos="fade-up">
+          <h3 class="team-count">Team <sup>(6)</sup></h3>
+          <div class="role-chips" role="group" aria-label="Filter team by role">
+            <button class="chip active" type="button" data-filter="all" aria-pressed="true">All</button>
+            <button class="chip" type="button" data-filter="Buying" aria-pressed="false">Buying</button>
+            <button class="chip" type="button" data-filter="Merchandising" aria-pressed="false">Merchandising</button>
+            <button class="chip" type="button" data-filter="Quality" aria-pressed="false">Quality</button>
+            <button class="chip" type="button" data-filter="Logistics" aria-pressed="false">Logistics</button>
+          </div>
+        </div>
+
+        <div class="team-layout" data-aos="fade-up">
+          <ol class="team-list" id="teamList">
+            <li class="team-row" tabindex="0" data-index="0" data-role="Buying">
+              <span class="t-idx">01</span>
+              <span class="t-arrow" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></span>
+              <span class="t-name" data-name="Amara Osei">Amara Osei</span>
+              <span class="t-role">Buying</span>
+              <span class="t-city">Mumbai</span>
+            </li>
+            <li class="team-row" tabindex="0" data-index="1" data-role="Merchandising">
+              <span class="t-idx">02</span>
+              <span class="t-arrow" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></span>
+              <span class="t-name" data-name="Daniel Reyes">Daniel Reyes</span>
+              <span class="t-role">Merchandising</span>
+              <span class="t-city">Dubai</span>
+            </li>
+            <li class="team-row" tabindex="0" data-index="2" data-role="Quality">
+              <span class="t-idx">03</span>
+              <span class="t-arrow" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></span>
+              <span class="t-name" data-name="Priya Shah">Priya Shah</span>
+              <span class="t-role">Quality</span>
+              <span class="t-city">Chennai</span>
+            </li>
+            <li class="team-row" tabindex="0" data-index="3" data-role="Merchandising">
+              <span class="t-idx">04</span>
+              <span class="t-arrow" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></span>
+              <span class="t-name" data-name="Lena Brandt">Lena Brandt</span>
+              <span class="t-role">Merchandising</span>
+              <span class="t-city">London</span>
+            </li>
+            <li class="team-row" tabindex="0" data-index="4" data-role="Logistics">
+              <span class="t-idx">05</span>
+              <span class="t-arrow" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></span>
+              <span class="t-name" data-name="Marcus Lee">Marcus Lee</span>
+              <span class="t-role">Logistics</span>
+              <span class="t-city">Singapore</span>
+            </li>
+            <li class="team-row" tabindex="0" data-index="5" data-role="Logistics">
+              <span class="t-idx">06</span>
+              <span class="t-arrow" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></span>
+              <span class="t-name" data-name="Sofia Marin">Sofia Marin</span>
+              <span class="t-role">Logistics</span>
+              <span class="t-city">Istanbul</span>
+            </li>
+          </ol>
+          <figure class="team-portrait">
+            <img class="is-active" data-index="0" src="../assets/images/pexels-arina-krasnikova-5418934.webp" alt="Amara Osei, Buying">
+            <img class="" data-index="1" src="../assets/images/pexels-shkrabaanthony-7081122.webp" alt="Daniel Reyes, Merchandising">
+            <img class="" data-index="2" src="../assets/images/pexels-cottonbro-9834926.webp" alt="Priya Shah, Quality">
+            <img class="" data-index="3" src="../assets/images/pexels-arina-krasnikova-5418887.webp" alt="Lena Brandt, Merchandising">
+            <img class="" data-index="4" src="../assets/images/pexels-cottonbro-5319503.webp" alt="Marcus Lee, Logistics">
+            <img class="" data-index="5" src="../assets/images/pexels-ron-lach-8386669.webp" alt="Sofia Marin, Logistics">
+            <figcaption class="team-caption" id="teamCaption">01 · Amara Osei</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. TESTIMONIALS -->
+    <section class="section testimonials">
+      <div class="container">
+        <header class="section-head" data-aos="fade-up">
+          <p class="eyebrow">Trusted by Retailers</p>
+          <h2 class="section-title">What Our Partners Say</h2>
+        </header>
+
+        <div class="qd-deck" id="quoteDeck" tabindex="0" role="region" aria-roledescription="carousel" aria-label="Partner testimonials" data-aos="fade-up">
+          <div class="qd-stage" id="qdStage">
+            <blockquote class="qd-card" data-index="0">
+              <div class="stars" aria-label="5 out of 5 stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+              <p>Sizing is consistent across every reorder, which saves us hours in the stockroom each season.</p>
+              <footer><img class="qd-avatar" src="../assets/images/avatars/avatar-amara.webp" alt="Portrait of Amara Osei" loading="lazy" width="52" height="52"><span><strong>Amara Osei</strong> · Owner, Northline Boutique</span></footer>
+            </blockquote>
+            <blockquote class="qd-card" data-index="1">
+              <div class="stars" aria-label="5 out of 5 stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+              <p>The pricing tiers are straightforward. We know our margin before we place the order.</p>
+              <footer><img class="qd-avatar" src="../assets/images/avatars/avatar-daniel.webp" alt="Portrait of Daniel Reyes" loading="lazy" width="52" height="52"><span><strong>Daniel Reyes</strong> · Buyer, Fieldstone Outfitters</span></footer>
+            </blockquote>
+            <blockquote class="qd-card" data-index="2">
+              <div class="stars" aria-label="4 out of 5 stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i></div>
+              <p>Kids' range is soft, durable and popular with parents. Dispatch has been reliably fast.</p>
+              <footer><img class="qd-avatar" src="../assets/images/avatars/avatar-priya.webp" alt="Portrait of Priya Shah" loading="lazy" width="52" height="52"><span><strong>Priya Shah</strong> · Founder, Little Acorn Kids</span></footer>
+            </blockquote>
+            <blockquote class="qd-card" data-index="3">
+              <div class="stars" aria-label="5 out of 5 stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+              <p>Our buyers check fabric swatches before every order, and returns are almost nonexistent now.</p>
+              <footer><img class="qd-avatar" src="../assets/images/avatars/avatar-meera.webp" alt="Portrait of Meera Iyer" loading="lazy" width="52" height="52"><span><strong>Meera Iyer</strong> · Head of Buying, Crestline Retail</span></footer>
+            </blockquote>
+            <blockquote class="qd-card" data-index="4">
+              <div class="stars" aria-label="4 out of 5 stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i></div>
+              <p>The minimum order suits our small boutique, and the team helped us mix sizes across the range.</p>
+              <footer><img class="qd-avatar" src="../assets/images/avatars/avatar-jonah.webp" alt="Portrait of Jonah Pike" loading="lazy" width="52" height="52"><span><strong>Jonah Pike</strong> · Owner, Ash &amp; Co.</span></footer>
+            </blockquote>
+          </div>
+
+          <div class="qd-controls">
+            <p class="qd-count" aria-live="polite"><span id="qdCur">01</span> / 05</p>
+            <div class="qd-dots">
+              <button class="qd-dot" type="button" data-index="0" aria-label="Show testimonial 1"></button>
+              <button class="qd-dot" type="button" data-index="1" aria-label="Show testimonial 2"></button>
+              <button class="qd-dot" type="button" data-index="2" aria-label="Show testimonial 3"></button>
+              <button class="qd-dot" type="button" data-index="3" aria-label="Show testimonial 4"></button>
+              <button class="qd-dot" type="button" data-index="4" aria-label="Show testimonial 5"></button>
+            </div>
+            <div class="qd-arrows">
+              <button class="qd-arrow" id="qdPrev" type="button" aria-label="Previous testimonial"><i class="fa-solid fa-arrow-left"></i></button>
+              <button class="qd-arrow" id="qdNext" type="button" aria-label="Next testimonial"><i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+          </div>
+          <div class="qd-progress" aria-hidden="true"><span id="qdBar"></span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 13. START TRADING -->
+    <section class="section partner" id="enquiry">
+      <div class="container">
+        <div class="partner-band" data-aos="fade-up">
+          <div class="partner-bg">
+            <img src="../assets/images/pexels-shvetsa-5325696.webp" alt="Boutique rails of garments" loading="lazy">
+          </div>
+          <div class="partner-content">
+            <p class="eyebrow">Start Trading</p>
+            <h2>Ready to Stock Your Store?</h2>
+            <p>Tell us your store size and product mix. Our trade team will send a tailored quote within one business day.</p>
+            <div class="partner-actions">
+              <a href="mailto:trade@threadline.example?subject=Quote%20Request" class="btn btn-light">Request a Quote</a>
+              <a href="#catalog" class="btn btn-outline-light">Download Catalog</a>
+            </div>
+            <div class="partner-contacts">
+              <span><i class="fa-solid fa-phone"></i> +91 98765 43210</span>
+              <span><i class="fa-solid fa-envelope"></i> trade@threadline.example</span>
+              <span><i class="fa-solid fa-location-dot"></i> Your city, Your country</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+  </main>
+
+  <!-- Footer (matches header logo) -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand" data-aos="fade-up" data-aos-delay="0">
+        <a href="index.html" class="logo" aria-label="Threadline Wholesale home">
+          <span class="logo-icon"><i class="fa-solid fa-shirt"></i></span>
+          <span class="logo-text">THREADLINE<small>WHOLESALE</small></span>
+        </a>
+        <p>Trade-focused garment supply for men, women and kids. Quality you can reorder with confidence.</p>
+        <div class="socials">
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+        </div>
+      </div>
+      <div class="footer-col" data-aos="fade-up" data-aos-delay="80">
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="index.html#categories">Men</a></li>
+          <li><a href="index.html#categories">Women</a></li>
+          <li><a href="index.html#categories">Kids</a></li>
+          <li><a href="index.html#catalog">Catalog</a></li>
+        </ul>
+      </div>
+      <div class="footer-col" data-aos="fade-up" data-aos-delay="160">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="index.html#team">Meet the Team</a></li>
+          <li><a href="#">Shipping</a></li>
+          <li><a href="#">Returns Policy</a></li>
+        </ul>
+      </div>
+      <div class="footer-col footer-contact" data-aos="fade-up" data-aos-delay="240">
+        <h4>Contact Us</h4>
+        <ul class="footer-contact-list">
+          <li><i class="fa-solid fa-phone" aria-hidden="true"></i><a href="tel:+919876543210">+91 98765 43210</a></li>
+          <li><i class="fa-solid fa-envelope" aria-hidden="true"></i><a href="mailto:trade@threadline.example">trade@threadline.example</a></li>
+          <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>Your street address, Chennai, Tamil Nadu</span></li>
+        </ul>
+      </div>
+      <div class="footer-cta" data-aos="fade-up" data-aos-delay="320">
+        <p class="footer-eyebrow">Let's build your range</p>
+        <p class="footer-headline">Stock your racks with confidence.</p>
+        <a href="contact.html" class="footer-cta-btn">Request samples <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>&copy; 2026 Threadline Wholesale. All rights reserved.</span>
+      <span class="footer-legal"><a href="#">Privacy</a> <a href="#">Terms</a></span>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- Scripts: GSAP, ScrollTrigger, AOS, Lenis (in this order), then main.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

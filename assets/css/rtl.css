@@ -1,0 +1,159 @@
+/* =========================================================
+   RTL overrides - activated by html[dir="rtl"]
+   Mirrors layout, arrows and spacing for right-to-left reading.
+   ========================================================= */
+
+html[dir="rtl"] body { direction: rtl; text-align: right; }
+
+html[dir="rtl"] h1,
+html[dir="rtl"] h2,
+html[dir="rtl"] h3,
+html[dir="rtl"] h4,
+html[dir="rtl"] p,
+html[dir="rtl"] li,
+html[dir="rtl"] label { text-align: inherit; }
+
+html[dir="rtl"] .section-head,
+html[dir="rtl"] .center-action,
+html[dir="rtl"] .stats-grid,
+html[dir="rtl"] .category-item { text-align: center; }
+
+/* Header: logo on the right, actions on the left */
+html[dir="rtl"] .header-inner { flex-direction: row-reverse; }
+html[dir="rtl"] .header-actions { flex-direction: row-reverse; }
+@media (min-width: 1025px) { html[dir="rtl"] .main-nav { flex-direction: row-reverse; } }
+html[dir="rtl"] .logo { flex-direction: row-reverse; }
+html[dir="rtl"] .logo-text { align-items: flex-end; }
+
+/* Icons flip direction */
+html[dir="rtl"] .link-arrow { flex-direction: row-reverse; }
+html[dir="rtl"] .link-arrow i { transform: scaleX(-1); }
+html[dir="rtl"] .btn i.fa-arrow-right { transform: scaleX(-1); }
+
+/* Hero and promo text blocks align right */
+html[dir="rtl"] .hero-content { margin-inline-start: auto; margin-inline-end: 0; text-align: right; }
+html[dir="rtl"] .hero-actions { justify-content: flex-start; flex-direction: row-reverse; }
+html[dir="rtl"] .hero-points { flex-direction: row-reverse; justify-content: flex-start; }
+html[dir="rtl"] .hero-points li { flex-direction: row-reverse; }
+html[dir="rtl"] .hero-media { justify-self: start; }
+html[dir="rtl"] .hero-badge { left: auto; right: -24px; }
+html[dir="rtl"] .hero-arch { margin-left: 0; }
+
+@media (max-width: 1024px) {
+  html[dir="rtl"] .hero-media { justify-self: center; }
+  html[dir="rtl"] .hero-badge { right: -12px; }
+}
+@media (max-width: 767px) {
+  html[dir="rtl"] .hero-badge { right: 12px; left: auto; }
+}
+html[dir="rtl"] .promo-actions { flex-direction: row-reverse; justify-content: flex-start; }
+html[dir="rtl"] .service-item { flex-direction: row-reverse; }
+html[dir="rtl"] .partner-actions { flex-direction: row-reverse; justify-content: flex-start; }
+html[dir="rtl"] .partner-contacts { flex-direction: row-reverse; justify-content: flex-start; }
+
+/* Lists and checkmarks */
+html[dir="rtl"] .price-list li,
+html[dir="rtl"] .enquiry-points li,
+html[dir="rtl"] .newsletter-text { flex-direction: row-reverse; }
+html[dir="rtl"] .price-list li { text-align: right; }
+html[dir="rtl"] .wish-btn { right: auto; left: 12px; }
+html[dir="rtl"] .ribbon { left: auto; right: 32px; }
+html[dir="rtl"] .product-info,
+html[dir="rtl"] .collection-body { text-align: right; }
+html[dir="rtl"] .swatches { flex-direction: row-reverse; justify-content: flex-start; }
+html[dir="rtl"] .stars { flex-direction: row-reverse; justify-content: flex-start; }
+html[dir="rtl"] .testimonial-card { text-align: right; }
+html[dir="rtl"] .testimonial-card footer { text-align: right; }
+
+/* Forms */
+html[dir="rtl"] .form-group input,
+html[dir="rtl"] .form-group select,
+html[dir="rtl"] .form-group textarea,
+html[dir="rtl"] .newsletter-form input { text-align: right; direction: rtl; }
+html[dir="rtl"] .form-group input[type="email"],
+html[dir="rtl"] .form-group input[type="tel"],
+html[dir="rtl"] .form-group input[type="number"],
+html[dir="rtl"] .newsletter-form input[type="email"] { text-align: left; direction: ltr; }
+html[dir="rtl"] .newsletter-form { flex-direction: row-reverse; }
+html[dir="rtl"] .error-msg { text-align: right; }
+
+/* Footer */
+html[dir="rtl"] .footer-bottom { flex-direction: row-reverse; }
+html[dir="rtl"] .payments { flex-direction: row-reverse; }
+html[dir="rtl"] .socials { flex-direction: row-reverse; justify-content: flex-start; }
+
+/* Mobile menu */
+html[dir="rtl"] .main-nav a { text-align: right; }
+
+/* Floating button moves to the left in RTL, so it stays on the outer edge */
+html[dir="rtl"] .back-to-top { right: auto; left: 24px; }
+
+@media (max-width: 767px) {
+  html[dir="rtl"] .back-to-top { left: 16px; }
+  html[dir="rtl"] .hero-actions { flex-direction: column; align-items: stretch; }
+}
+
+/* Contact page */
+html[dir="rtl"] .map-card { left: auto; right: 24px; }
+html[dir="rtl"] .hours-table td:last-child { text-align: left; }
+html[dir="rtl"] .map-card p i { margin-inline-end: 0; }
+@media (max-width: 767px) {
+  html[dir="rtl"] .map-card { left: auto; right: 12px; }
+}
+
+/* Quote deck */
+html[dir="rtl"] .qd-controls { flex-direction: row-reverse; }
+html[dir="rtl"] .qd-count { order: 3; }
+html[dir="rtl"] .qd-arrow i { transform: scaleX(-1); }
+html[dir="rtl"] .qd-card { text-align: right; }
+html[dir="rtl"] .qd-progress span { transform-origin: right center; }
+
+/* Home 2: English headings keep word order and full stops in RTL, aligned right */
+html[dir="rtl"] .h2-title, html[dir="rtl"] .h2-hero-title, html[dir="rtl"] .h2-close-title, html[dir="rtl"] .h2-sub, html[dir="rtl"] .h2-close-sub { direction: ltr; text-align: right; }
+html[dir="rtl"] .h2-head-centre .h2-title { text-align: center; }
+html[dir="rtl"] .h2-cap h2, html[dir="rtl"] .h2-cap p:last-child { direction: ltr; text-align: right; }
+
+/* Footer (5 columns) */
+html[dir="rtl"] .footer-cta-btn svg,
+html[dir="rtl"] .footer-cta-btn i { transform: scaleX(-1); }
+html[dir="rtl"] .footer-contact-list li { text-align: right; }
+
+/* English copy in the RTL layout: each text block takes its direction from its own text, so words keep their order
+   and full stops stay at the end of the sentence. The page layout still mirrors. */
+[dir="rtl"] :is(p, li, h1, h2, h3, h4, h5, h6, blockquote, figcaption, td, th, dt, dd, [data-split], .eyebrow) {
+  unicode-bidi: plaintext;
+}
+
+/* Redesigned heroes: minimum-order.html and contact.html */
+html[dir="rtl"] .mo-hero-copy, html[dir="rtl"] .ct-hero-copy { margin-inline-start: auto; text-align: right; }
+html[dir="rtl"] .mo-hero-facts li { align-items: flex-start; }
+html[dir="rtl"] .mo-live { flex-direction: row-reverse; }
+html[dir="rtl"] .ct-hero-points { justify-content: flex-start; }
+html[dir="rtl"] .ct-photo-main { inset-inline-start: auto; inset-inline-end: 0; }
+html[dir="rtl"] .ct-photo-side { right: auto; left: 0; }
+html[dir="rtl"] .ct-card-reply, html[dir="rtl"] .ct-card-hours { inset-inline-start: auto; inset-inline-end: 22px; }
+@media (max-width: 767px) {
+  html[dir="rtl"] .ct-card-reply, html[dir="rtl"] .ct-card-hours { inset-inline-start: auto; inset-inline-end: 14px; }
+}
+
+/* Contact map layout */
+html[dir="rtl"] .map-info { text-align: right; }
+html[dir="rtl"] .map-info-list li { flex-direction: row-reverse; text-align: right; }
+html[dir="rtl"] .map-info-note { flex-direction: row-reverse; text-align: right; }
+html[dir="rtl"] .map-info-actions { justify-content: flex-start; flex-direction: row-reverse; }
+
+/* Minimum order hero v2 */
+html[dir="rtl"] .mo-photo-main { left: 0; right: 16%; }
+html[dir="rtl"] .mo-photo-side { left: auto; right: 0; }
+html[dir="rtl"] .mo-hero-visual .mo-hero-panel { right: auto; left: 0; }
+@media (max-width: 1024px) {
+  html[dir="rtl"] .mo-photo-side { left: auto; right: 0; }
+}
+
+/* Minimum order hero v3 */
+html[dir="rtl"] .mo-hero-copy { text-align: right; }
+html[dir="rtl"] .mo-hero-base .mo-hero-facts li { align-items: flex-start; }
+
+/* Minimum order hero v4 */
+html[dir="rtl"] .mo-hero-copy { text-align: right; }
+html[dir="rtl"] .mo-hero-facts li { align-items: flex-start; }
